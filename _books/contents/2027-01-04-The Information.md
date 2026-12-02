@@ -14,6 +14,7 @@ book_author: "James Gleick"
 book_publisher: "Varies by edition"
 book_date: 2011
 book_pages: "Varies by edition"
+permalink: /books/The-Information/
 ---
 
 ## Introduction

@@ -14,6 +14,7 @@ book_author: "Richard Dawkins"
 book_publisher: "Varies by edition"
 book_date: 1976
 book_pages: "Varies by edition"
+permalink: /books/The-Selfish-Gene/
 ---
 
 ## Introduction

@@ -14,6 +14,7 @@ book_author: "David Graeber and David Wengrow"
 book_publisher: "Varies by edition"
 book_date: 2021
 book_pages: "Varies by edition"
+permalink: /books/The-Dawn-of-Everything/
 ---
 
 ## Introduction

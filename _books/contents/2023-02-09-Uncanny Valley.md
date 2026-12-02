@@ -16,6 +16,7 @@ book_author: Anna Wiener
 book_publisher: MCD
 book_date: 2020
 book_pages: 240
+permalink: /books/Uncanny-Valley/
 ---
 
 **Uncanny Valley** focuses on Wiener's transition from the publishing industry to a series of jobs at technology companies, and her gradual disillusionment with the technology industry. It is a must-read for anyone who wants to understand the forces that are shaping our world today.

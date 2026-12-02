@@ -16,6 +16,7 @@ book_author: Andy Greenberg
 book_publisher: Plume
 book_date: 2012
 book_pages: 400
+permalink: /books/This-Machine-Kills-Secrets-Julian-Assange-the-Cypherpunks-and-Their-Fight-to-Empower-Whistleblowers/
 ---
 
 This is a book by Andy Greenberg, published in 2012. It tells the story of WikiLeaks, the whistleblowing website founded by Julian Assange, and the cypherpunks, the group of computer scientists and activists who developed the cryptography tools that WikiLeaks uses to protect its sources.

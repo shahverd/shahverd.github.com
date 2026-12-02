@@ -14,6 +14,7 @@ book_author: "Peter Frankopan"
 book_publisher: "Varies by edition"
 book_date: 2015
 book_pages: "Varies by edition"
+permalink: /books/The-Silk-Roads/
 ---
 
 ## Introduction

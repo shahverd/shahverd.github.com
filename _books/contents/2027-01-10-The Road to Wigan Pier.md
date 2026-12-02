@@ -14,6 +14,7 @@ book_author: "George Orwell"
 book_publisher: "Varies by edition"
 book_date: 1937
 book_pages: "Varies by edition"
+permalink: /books/The-Road-to-Wigan-Pier/
 ---
 
 ## Introduction

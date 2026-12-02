@@ -14,6 +14,7 @@ book_author: "Richard Rhodes"
 book_publisher: "Varies by edition"
 book_date: 1986
 book_pages: "Varies by edition"
+permalink: /books/The-Making-of-the-Atomic-Bomb/
 ---
 
 ## Introduction

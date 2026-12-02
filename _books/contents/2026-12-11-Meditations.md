@@ -14,6 +14,7 @@ book_author: "Marcus Aurelius"
 book_publisher: "Varies by edition"
 book_date: 180
 book_pages: "Varies by edition"
+permalink: /books/Meditations/
 ---
 
 ## Introduction

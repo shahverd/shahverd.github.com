@@ -14,6 +14,7 @@ book_author: "Jonathan Haidt"
 book_publisher: "Varies by edition"
 book_date: 2012
 book_pages: "Varies by edition"
+permalink: /books/The-Righteous-Mind/
 ---
 
 ## Introduction

@@ -14,6 +14,7 @@ book_author: "Siddhartha Mukherjee"
 book_publisher: "Varies by edition"
 book_date: 2010
 book_pages: "Varies by edition"
+permalink: /books/The-Emperor-of-All-Maladies/
 ---
 
 ## Introduction

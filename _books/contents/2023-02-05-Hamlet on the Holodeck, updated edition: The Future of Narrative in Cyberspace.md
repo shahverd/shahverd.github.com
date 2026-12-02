@@ -16,6 +16,7 @@ book_author: Janet H. Murray
 book_publisher: The MIT Press
 book_date: 2017
 book_pages: 440
+permalink: /books/Hamlet-on-the-Holodeck-updated-edition-The-Future-of-Narrative-in-Cyberspace/
 ---
 
 This is a landmark work in the field of digital storytelling, exploring the potential of new technologies to create interactive narratives that are more immersive and engaging than traditional forms of storytelling.

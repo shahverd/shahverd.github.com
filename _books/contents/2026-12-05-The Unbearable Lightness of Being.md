@@ -14,6 +14,7 @@ book_author: "Milan Kundera"
 book_publisher: "Varies by edition"
 book_date: 1984
 book_pages: "Varies by edition"
+permalink: /books/The-Unbearable-Lightness-of-Being/
 ---
 
 ## Introduction

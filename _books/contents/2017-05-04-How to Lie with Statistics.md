@@ -16,6 +16,7 @@ book_author: Darrell Huff
 book_publisher: W. W. Norton & Company
 book_date: 1954
 book_pages: 144
+permalink: /books/How-to-Lie-with-Statistics/
 ---
 
 ‘How to Lie with Statistics’ was published in 1954, in all its essences it’s quite an old book. So what made a 20 something year old man into to read a book published before he was born?

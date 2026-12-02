@@ -16,6 +16,7 @@ book_author: Bill Clinton & James Patterson
 book_publisher: Alfred A. Knopf and Little, Brown & Co.
 book_date: 2018
 book_pages: 500
+permalink: /books/The-President-Is-Missing/
 ---
 
 It sticks you to your chair, even if you are facing 500 pages! The book captured my attention from page one and I could not put it down.

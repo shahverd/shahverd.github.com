@@ -14,6 +14,7 @@ book_author: "Hannah Arendt"
 book_publisher: "Varies by edition"
 book_date: 1951
 book_pages: "Varies by edition"
+permalink: /books/The-Origins-of-Totalitarianism/
 ---
 
 ## Introduction

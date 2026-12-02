@@ -14,6 +14,7 @@ book_author: "Nick Bostrom"
 book_publisher: "Varies by edition"
 book_date: 2014
 book_pages: "Varies by edition"
+permalink: /books/Superintelligence/
 ---
 
 ## Introduction

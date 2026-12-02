@@ -14,6 +14,7 @@ book_author: "Friedrich Nietzsche"
 book_publisher: "Varies by edition"
 book_date: 1886
 book_pages: "Varies by edition"
+permalink: /books/Beyond-Good-and-Evil/
 ---
 
 ## Introduction

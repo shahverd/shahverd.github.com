@@ -14,6 +14,7 @@ book_author: "Daniel Kahneman"
 book_publisher: "Varies by edition"
 book_date: 2011
 book_pages: "Varies by edition"
+permalink: /books/Thinking-Fast-and-Slow/
 ---
 
 ## Introduction

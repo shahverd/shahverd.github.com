@@ -14,6 +14,7 @@ book_author: "Fernando Pessoa"
 book_publisher: "Varies by edition"
 book_date: 1982
 book_pages: "Varies by edition"
+permalink: /books/The-Book-of-Disquiet/
 ---
 
 ## Introduction

@@ -14,6 +14,7 @@ book_author: "Albert Camus"
 book_publisher: "Varies by edition"
 book_date: 1942
 book_pages: "Varies by edition"
+permalink: /books/The-Stranger/
 ---
 
 ## Introduction

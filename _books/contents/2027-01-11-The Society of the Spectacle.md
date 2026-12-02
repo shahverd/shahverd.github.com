@@ -14,6 +14,7 @@ book_author: "Guy Debord"
 book_publisher: "Varies by edition"
 book_date: 1967
 book_pages: "Varies by edition"
+permalink: /books/The-Society-of-the-Spectacle/
 ---
 
 ## Introduction

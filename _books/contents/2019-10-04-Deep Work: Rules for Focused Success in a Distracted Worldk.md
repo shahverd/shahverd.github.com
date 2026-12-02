@@ -16,6 +16,7 @@ book_author: Cal Newport
 book_publisher: Grand Central Publishing
 book_date: 2016
 book_pages: 304
+permalink: /books/Deep-Work-Rules-for-Focused-Success-in-a-Distracted-Worldk/
 ---
 
 Generally speaking, I don’t like the idea of self-help books, but I kind of needed to spend time on one, and it happened to be a book titled Deep Work.

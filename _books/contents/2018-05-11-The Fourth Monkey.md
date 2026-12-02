@@ -16,6 +16,7 @@ book_author: 	J.D. Barker
 book_publisher: Houghton Mifflin Harcourt
 book_date: 2017
 book_pages: 420
+permalink: /books/The-Fourth-Monkey/
 ---
 
 A mystery! The story is set in modern day Chicago and tells of a particularly savage serial killer, and a Detective who is the head of the hunting team. Also there is a big portion on the story from reading the dairy of the killer, which is set in old days of his childhood. What really made me keep reading this novel was the fact that there are chapters which read as diary entries that reflect the killer’s thoughts from the moment he was a child. So it shows how a child grew up and what he saw in his childhood, that made him a serial killer.

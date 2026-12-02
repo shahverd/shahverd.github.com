@@ -16,6 +16,7 @@ book_author: Robert Cialdini
 book_publisher: Pearson
 book_date: 1984
 book_pages: 344
+permalink: /books/Influence-Science-and-Practice/
 ---
 
 **This is a great book!** I wish I had read it at the ages 15 or 20. Although, even revised, you can tell it was written in the 80’s. It detracts nothing from the book - it only shows that it is as relevent today.

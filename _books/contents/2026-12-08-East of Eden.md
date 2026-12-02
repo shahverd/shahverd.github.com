@@ -14,6 +14,7 @@ book_author: "John Steinbeck"
 book_publisher: "Varies by edition"
 book_date: 1952
 book_pages: "Varies by edition"
+permalink: /books/East-of-Eden/
 ---
 
 ## Introduction

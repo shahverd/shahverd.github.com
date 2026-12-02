@@ -14,6 +14,7 @@ book_author: "Fyodor Dostoevsky"
 book_publisher: "Varies by edition"
 book_date: 1866
 book_pages: "Varies by edition"
+permalink: /books/Crime-and-Punishment/
 ---
 
 ## Introduction

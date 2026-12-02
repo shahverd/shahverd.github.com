@@ -16,6 +16,7 @@ book_author: Mike Isaac
 book_publisher:	W. W. Norton  
 book_date: 2019
 book_pages: 420
+permalink: /books/Super-Pumped-The-Battle-for-Uber/
 ---
 
 As New York Times and Wall Street Journal **Bestseller**, The book covers the events between the founding of Uber in 2009 and its initial public offering in 2019. It is a must-read for anyone interested in Silicon Valley, the sharing economy, or the future of transportation.

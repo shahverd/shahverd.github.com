@@ -14,6 +14,7 @@ book_author: "Shoshana Zuboff"
 book_publisher: "Varies by edition"
 book_date: 2019
 book_pages: "Varies by edition"
+permalink: /books/The-Age-of-Surveillance-Capitalism/
 ---
 
 ## Introduction

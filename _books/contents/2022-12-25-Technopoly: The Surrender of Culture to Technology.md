@@ -16,6 +16,7 @@ book_author: Neil Postman
 book_publisher: Vintage
 book_date: 1992
 book_pages: 250
+permalink: /books/Technopoly-The-Surrender-of-Culture-to-Technology/
 ---
 
 This is one my top books I've ever read and liked. In this book, Postman argues that we are living in a technopoly, a society in which technology is deified and all other aspects of culture are subordinated to it. He defines technopoly as "a culture ruled by technique" and argues that it is characterized by a number of features, including:

@@ -14,6 +14,7 @@ book_author: "Douglas Hofstadter"
 book_publisher: "Varies by edition"
 book_date: 1979
 book_pages: "Varies by edition"
+permalink: /books/Gdel-Escher-Bach/
 ---
 
 ## Introduction

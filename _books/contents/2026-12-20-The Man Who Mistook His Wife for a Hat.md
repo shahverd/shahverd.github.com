@@ -14,6 +14,7 @@ book_author: "Oliver Sacks"
 book_publisher: "Varies by edition"
 book_date: 1985
 book_pages: "Varies by edition"
+permalink: /books/The-Man-Who-Mistook-His-Wife-for-a-Hat/
 ---
 
 ## Introduction

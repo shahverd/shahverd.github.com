@@ -16,6 +16,7 @@ book_author: Mark Bergen
 book_publisher: Viking
 book_date: 2022
 book_pages: 464
+permalink: /books/Like-Comment-Subscribe-Inside-YouTubes-Chaotic-Rise-to-World-Domination/
 ---
 
 In this book, Mark Bergen who is a technology reporter at Bloomberg, tells the story of YouTube, from its early days as a college project to its current status as one of the most popular websites in the world.

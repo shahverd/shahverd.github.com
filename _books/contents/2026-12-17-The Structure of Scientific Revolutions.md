@@ -14,6 +14,7 @@ book_author: "Thomas S. Kuhn"
 book_publisher: "Varies by edition"
 book_date: 1962
 book_pages: "Varies by edition"
+permalink: /books/The-Structure-of-Scientific-Revolutions/
 ---
 
 ## Introduction

@@ -14,6 +14,7 @@ book_author: "Karl Popper"
 book_publisher: "Varies by edition"
 book_date: 1945
 book_pages: "Varies by edition"
+permalink: /books/The-Open-Society-and-Its-Enemies/
 ---
 
 ## Introduction

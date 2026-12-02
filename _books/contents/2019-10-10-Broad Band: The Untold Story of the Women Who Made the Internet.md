@@ -16,6 +16,7 @@ book_author: Claire L. Evans
 book_publisher:	Penguin Putnam Inc.
 book_date: 2018
 book_pages: 290
+permalink: /books/Broad-Band-The-Untold-Story-of-the-Women-Who-Made-the-Internet/
 ---
 
 **Broad Band** is a book that tells the stories of the women who made the internet what it is today. It is a must-read for anyone interested in the history of technology or the role of women in society.

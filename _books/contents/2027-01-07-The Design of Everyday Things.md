@@ -14,6 +14,7 @@ book_author: "Don Norman"
 book_publisher: "Varies by edition"
 book_date: 1988
 book_pages: "Varies by edition"
+permalink: /books/The-Design-of-Everyday-Things/
 ---
 
 ## Introduction

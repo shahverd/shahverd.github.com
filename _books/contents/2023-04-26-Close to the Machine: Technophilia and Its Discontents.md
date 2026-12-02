@@ -16,6 +16,7 @@ book_author: Ellen Ullman
 book_publisher: Picador
 book_date: 1997
 book_pages: 210
+permalink: /books/Close-to-the-Machine-Technophilia-and-Its-Discontents/
 ---
 
 This is a book by Ellen Ullman about her experiences as a software engineer in Silicon Valley. The book explores the intersection of people and technology, the strange ecstasy of being at the forefront of the technological revolution, and the difficulty of translating the inherent messiness of human life into artful and efficient code.

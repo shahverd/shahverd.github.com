@@ -14,6 +14,7 @@ book_author: "Ernest Becker"
 book_publisher: "Varies by edition"
 book_date: 1973
 book_pages: "Varies by edition"
+permalink: /books/The-Denial-of-Death/
 ---
 
 ## Introduction

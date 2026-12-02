@@ -15,7 +15,8 @@ hidden: false
 book_author: Kate Losse
 book_publisher: Free Press
 book_date: 2014
-book_pages: 260 
+book_pages: 260
+permalink: /books/The-Boy-Kings-A-Journey-into-the-Heart-of-the-Social-Network/
 ---
 
 This is a book by Katherine Losse, published in 2012. It is a memoir of Losse's time working at Facebook as employee number 51. Losse provides a behind-the-scenes look at the company's early days, from its founding by Mark Zuckerberg to its rapid growth into a global phenomenon.

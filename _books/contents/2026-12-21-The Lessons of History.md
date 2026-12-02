@@ -14,6 +14,7 @@ book_author: "Will Durant and Ariel Durant"
 book_publisher: "Varies by edition"
 book_date: 1968
 book_pages: "Varies by edition"
+permalink: /books/The-Lessons-of-History/
 ---
 
 ## Introduction

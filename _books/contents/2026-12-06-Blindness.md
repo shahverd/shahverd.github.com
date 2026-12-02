@@ -14,6 +14,7 @@ book_author: "José Saramago"
 book_publisher: "Varies by edition"
 book_date: 1995
 book_pages: "Varies by edition"
+permalink: /books/Blindness/
 ---
 
 ## Introduction
