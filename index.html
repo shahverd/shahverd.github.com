@@ -1,9 +1,10 @@
+
 ---
 layout: default
 title: Home
 ---
 
-<!-- Books: Main Section -->
+<!-- Books -->
 <section class="featured-posts">
 
   <div class="section-title">
@@ -16,24 +17,30 @@ title: Home
   </div>
 
   <div class="row">
-    {% assign book_counter = 0 %}
 
-    {% for book in site.books reversed %}
-      {% if book.featured == true %}
+    {% assign post_counter = 0 %}
+
+    {% for post in site.books reversed %}
+
+      {% if post.featured == true %}
+
         {% include featuredbox_book.html %}
-        {% assign book_counter = book_counter | plus: 1 %}
 
-        {% if book_counter == 6 %}
+        {% assign post_counter = post_counter | plus: 1 %}
+
+        {% if post_counter == 6 %}
           {% break %}
         {% endif %}
-      {% endif %}
-    {% endfor %}
-  </div>
 
+      {% endif %}
+
+    {% endfor %}
+
+  </div>
 </section>
 
 
-<!-- Latest Notes: Secondary Section -->
+<!-- Latest Notes -->
 <section class="recent-posts">
 
   <div class="section-title">
