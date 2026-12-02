@@ -263,3 +263,45 @@ pre {
     }
 
 }
+
+
+
+
+
+
+
+
+
+
+
+/* -----------------------------------------
+   11. Book and Note card appearance
+----------------------------------------- */
+
+/* Book cards */
+.featured-posts .listfeaturedtag .card {
+    background-color: #F6F2E9;
+    border: 1px solid #E6DFD2;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.featured-posts .listfeaturedtag .card-body {
+    background-color: transparent;
+}
+
+/* Note cards */
+.recent-posts .card {
+    background-color: #F3F6F7;
+    border: 1px solid #E1E7E9;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.recent-posts .card-body,
+.recent-posts .card-footer {
+    background-color: transparent;
+}
+
