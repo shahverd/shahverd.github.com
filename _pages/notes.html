@@ -1,0 +1,22 @@
+
+---
+layout: default
+title: Notes
+permalink: /notes/
+---
+
+<section class="recent-posts">
+
+  <div class="section-title">
+    <h2><span>Notes</span></h2>
+  </div>
+
+  <div class="row listrecent">
+
+    {% for post in site.posts %}
+      {% include postbox.html %}
+    {% endfor %}
+
+  </div>
+
+</section>
