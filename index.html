@@ -1,88 +1,57 @@
+
 ---
 layout: default
 title: Home
 ---
 
-{% if page.url == "/" %}
-
-<!-- Featured
-================================================== -->
+<!-- Books: Main Section -->
 <section class="featured-posts">
-    <div class="section-title">
-        <h2><span>Featured Articles</span></h2>
-    </div>
-    <div class="row">
 
-    {% for post in site.posts %}
+  <div class="section-title">
+    <h2>
+      <span>Selected Books</span>
+      <small>
+        <a href="/books/">(View All Books)</a>
+      </small>
+    </h2>
+  </div>
 
-        {% if post.featured == true %}
+  <div class="row">
+    {% assign book_counter = 0 %}
 
-            {% include featuredbox_post.html %}
+    {% for book in site.books reversed %}
+      {% if book.featured == true %}
+        {% include featuredbox_book.html %}
+        {% assign book_counter = book_counter | plus: 1 %}
 
+        {% if book_counter == 6 %}
+          {% break %}
         {% endif %}
-
+      {% endif %}
     {% endfor %}
+  </div>
 
-    </div>
 </section>
 
-{% endif %}
 
-<!-- Posts Index
-================================================== -->
+<!-- Latest Notes: Secondary Section -->
 <section class="recent-posts">
 
-    <div class="section-title">
+  <div class="section-title">
+    <h2>
+      <span>Latest Notes</span>
+      <small>
+        <a href="/notes/">(View All Notes)</a>
+      </small>
+    </h2>
+  </div>
 
-        <h2><span>All Articles</span></h2>
+  <div class="row listrecent">
 
-    </div>
-
-    <div class="row listrecent">
-
-        {% for post in paginator.posts %}
-
-        {% include postbox.html %}
-
-        {% endfor %}
-
-    </div>
-
-</section>
-
-<!-- Pagination
-================================================== -->
-<div class="bottompagination">
-<div class="pointerup"><i class="fa fa-caret-up"></i></div>
-<span class="navigation" role="navigation">
-    {% include pagination.html %}
-</span>
-</div>
-
-
-<!-- First Page Book row
-================================================== -->
-<section class="featured-posts">
-    <div class="section-title">
-        <h2><span>Top Books</span> <small> <a href="/books/">(See Full List Here)</a></small> </h2>
-    </div>
-    <div class="row">
-
-    {% assign post_counter = 0 %}
-    {% for post in site.books reversed %}
-
-        {% if post.featured == true %}
-
-            {% include featuredbox_book.html %}
-
-            {% assign post_counter = post_counter | plus:1 %}
-            {% if post_counter == 6 %}
-                {% break %}
-            {% endif %}
-
-        {% endif %}
-
+    {% for post in site.posts limit:4 %}
+      {% include postbox.html %}
     {% endfor %}
 
-    </div>
+  </div>
+
 </section>
