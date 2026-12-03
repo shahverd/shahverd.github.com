@@ -1,0 +1,47 @@
+---
+layout: default
+---
+<div class="course-page">
+  <header class="course-hero {% unless page.image %}course-hero-no-image{% endunless %}">
+    {% if page.image %}
+    <img class="course-hero-image" src="{{ site.baseurl }}/{{ page.image }}" alt="{{ page.title }}">
+    {% endif %}
+    <div class="course-hero-copy">
+      <p class="course-eyebrow">LEARNING PATH</p>
+      <h1>{{ page.title }}</h1>
+      {% if page.description %}<p class="course-description">{{ page.description }}</p>{% endif %}
+      <div class="course-meta">
+        {% if page.level %}<span>{{ page.level }}</span>{% endif %}
+        {% assign course_lessons = site.lessons | where: "course", page.course_id | sort: "lesson" %}
+        <span>{{ course_lessons.size }} lessons</span>
+        {% if page.status %}<span>{{ page.status }}</span>{% endif %}
+      </div>
+    </div>
+  </header>
+
+  <div class="course-intro article-post">
+    {{ content }}
+  </div>
+
+  <section class="course-curriculum">
+    <div class="course-section-heading">
+      <div>
+        <p class="course-eyebrow">CURRICULUM</p>
+        <h2>Course lessons</h2>
+      </div>
+      <span class="course-count">{{ course_lessons.size }} lessons</span>
+    </div>
+    <ol class="course-lesson-list">
+      {% for lesson in course_lessons %}
+      <li>
+        <a href="{{ lesson.url | relative_url }}" class="course-lesson-link">
+          <span class="course-lesson-number">{{ lesson.lesson | prepend: '0' | slice: -2, 2 }}</span>
+          <span class="course-lesson-title">{{ lesson.title }}</span>
+          <span class="course-lesson-arrow" aria-hidden="true">→</span>
+        </a>
+        {% if lesson.description %}<p>{{ lesson.description }}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+</div>

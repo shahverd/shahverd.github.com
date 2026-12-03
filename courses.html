@@ -1,0 +1,29 @@
+---
+layout: page
+title: Courses
+permalink: /courses/
+---
+<p class="courses-index-intro">Structured, practical learning paths covering software engineering and open-source technologies.</p>
+
+<div class="courses-grid">
+  {% assign sorted_courses = site.courses | sort: "title" %}
+  {% for course in sorted_courses %}
+  {% assign lesson_count = site.lessons | where: "course", course.course_id | size %}
+  <article class="course-card">
+    {% if course.image %}
+    <a href="{{ course.url | relative_url }}" class="course-card-image-link">
+      <img src="{{ site.baseurl }}/{{ course.image }}" alt="{{ course.title }}">
+    </a>
+    {% endif %}
+    <div class="course-card-body">
+      <p class="course-eyebrow">COURSE</p>
+      <h2><a href="{{ course.url | relative_url }}">{{ course.title }}</a></h2>
+      <p>{{ course.description }}</p>
+      <div class="course-card-footer">
+        <span>{{ lesson_count }} lessons</span>
+        <a href="{{ course.url | relative_url }}">Explore course →</a>
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</div>

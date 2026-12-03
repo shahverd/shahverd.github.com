@@ -2,7 +2,7 @@
 layout: post
 title: Hello World in TensorFlow
 author: mostafa
-categories: [ TensorFlow, Toturials ]
+categories: [ TensorFlow, Tutorials ]
 tags: [ TensorFlow, Hello World, Programming, AI, Machine Learning]
 image: images/posts/hello-world.jpg
 description: Learn how to write a simple `Hello World` program in TensorFlow, which is the first program you should learn to develop in TensorFlow.
@@ -60,7 +60,7 @@ There are different ways to run the "Hello World" program in TensorFlow, dependi
     3. Click on the "play" button on the left side of the code cell that contains the "Hello World" program.
     4. Wait for the code to run and see the output below the cell.
 
-- **Local IDE**: If you have Python installed on your local machine, you can use any IDE (Integrated Development Environment) of your choice to run the "Hello World" program. Some popular IDEs are PyCharm, Visual Studio Code, Spyder, etc. You will also need to install TensorFlow 2 on your local machine by following these instructions: [Installation Of Tensorflow](Installation-Of-Tensorflow.html). To run the "Hello World" program on your local IDE, follow these steps:
+- **Local IDE**: If you have Python installed on your local machine, you can use any IDE (Integrated Development Environment) of your choice to run the "Hello World" program. Some popular IDEs are PyCharm, Visual Studio Code, Spyder, etc. You will also need to install TensorFlow 2 on your local machine by following these instructions: [Installation Of TensorFlow](Installation-Of-TensorFlow.html). To run the "Hello World" program on your local IDE, follow these steps:
 
     1. Create a new Python file and name it hello_world.py.
     2. Copy and paste the code for the "Hello World" program into the file.

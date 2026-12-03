@@ -1,0 +1,79 @@
+---
+layout: default
+---
+{% assign course = site.courses | where: "course_id", page.course | first %}
+{% assign course_lessons = site.lessons | where: "course", page.course | sort: "lesson" %}
+{% assign current_index = nil %}
+{% for item in course_lessons %}
+  {% if item.url == page.url %}
+    {% assign current_index = forloop.index0 %}
+  {% endif %}
+{% endfor %}
+{% assign previous_index = current_index | minus: 1 %}
+{% assign next_index = current_index | plus: 1 %}
+{% assign previous_lesson = course_lessons[previous_index] %}
+{% assign next_lesson = course_lessons[next_index] %}
+
+<div class="lesson-page">
+  <div class="lesson-topline">
+    <a href="{{ course.url | relative_url }}" class="lesson-course-link">← {{ course.title }}</a>
+    <span>LESSON {{ page.lesson }}{% if course_lessons.size %} / {{ course_lessons.size }}{% endif %}</span>
+  </div>
+
+  <div class="lesson-grid">
+    <aside class="lesson-sidebar">
+      <div class="lesson-sidebar-heading">
+        <p class="course-eyebrow">COURSE CONTENTS</p>
+        <h2>{{ course.title }}</h2>
+      </div>
+      <ol class="lesson-sidebar-list">
+        {% for item in course_lessons %}
+        <li class="{% if item.url == page.url %}is-current{% endif %}">
+          <a href="{{ item.url | relative_url }}">
+            <span class="sidebar-lesson-number">{{ item.lesson | prepend: '0' | slice: -2, 2 }}</span>
+            <span>{{ item.title }}</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ol>
+    </aside>
+
+    <article class="lesson-article">
+      <header class="lesson-header">
+        <p class="course-eyebrow">{{ course.title }}</p>
+        <h1>{{ page.title }}</h1>
+        {% if page.description %}<p class="lesson-description">{{ page.description }}</p>{% endif %}
+      </header>
+
+      {% if page.image %}
+      <img class="lesson-featured-image" src="{% if page.image contains '://' %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" alt="{{ page.title }}">
+      {% endif %}
+
+      <div class="article-post lesson-content">
+        {{ content }}
+      </div>
+
+      <nav class="lesson-pagination" aria-label="Lesson navigation">
+        {% if previous_lesson %}
+        <a class="lesson-nav-card previous" href="{{ previous_lesson.url | relative_url }}">
+          <span>← Previous lesson</span>
+          <strong>{{ previous_lesson.title }}</strong>
+        </a>
+        {% else %}
+        <span></span>
+        {% endif %}
+        {% if next_lesson %}
+        <a class="lesson-nav-card next" href="{{ next_lesson.url | relative_url }}">
+          <span>Next lesson →</span>
+          <strong>{{ next_lesson.title }}</strong>
+        </a>
+        {% else %}
+        <a class="lesson-nav-card next" href="{{ course.url | relative_url }}">
+          <span>Course complete</span>
+          <strong>Back to course overview</strong>
+        </a>
+        {% endif %}
+      </nav>
+    </article>
+  </div>
+</div>

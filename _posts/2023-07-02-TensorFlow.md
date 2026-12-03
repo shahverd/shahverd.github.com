@@ -2,8 +2,8 @@
 layout: post
 title: "Introduction to TensorFlow"
 author: mostafa
-categories: [ Tensorflow, Toturials ]
-tags: [ Introduction, Tensorflow, Basics ]
+categories: [ TensorFlow, Tutorials ]
+tags: [ Introduction, TensorFlow, Basics ]
 image: images/posts/tensorflow-logo.png
 description: What is TensorFlow? How does TensorFlow work? What can you do with TensorFlow? How to get started with TensorFlow?
 rating:

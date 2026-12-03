@@ -1,9 +1,9 @@
 ---
 layout: post
-title: Installation of Tensorflow
+title: Installation of TensorFlow
 author: mostafa
-categories: [ Tensorflow, Toturials ]
-tags: [ Tensorflow, Toturial, Python, Installation, Step By Step]
+categories: [ TensorFlow, Tutorials ]
+tags: [ TensorFlow, Toturial, Python, Installation, Step By Step]
 image: images/posts/tensorflow_python.jpg
 description: I will show you how to install TensorFlow with pip, the standard package manager for Python, and other methods that you can use depending on your preferences and needs.
 rating:
