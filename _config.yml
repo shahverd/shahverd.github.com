@@ -1,7 +1,7 @@
 # Site
 name: "Mostafa Shahverdy's Blog"
 title: "Mostafa Shahverdy's Blog"
-description: "Personal Ideas and Book Recommendations"
+description: "Book Recommendations and Personal Ideas"
 logo: 'images/avatar.jpg'
 favicon: 'images/favicon.ico'
 baseurl: 
@@ -25,7 +25,7 @@ authors:
     email: shahverdy.m+personal_blog@gmail.com
     web: https://www.shahverd.ir
     twitter: https://twitter.com/shahverd
-    description: "Husband, Father, Automating engineer, 🚀 SaaS Founder ☁️ AWS DevOps ❤️ Python 💻 AI / Machine Learning"
+    description: "Husband & Father ❤️ | Software Engineer 💻 | SaaS Founder 🚀 | Go & Python 🐍 | AWS & DevOps ☁️ | AI & Machine Learning 🤖"
 
 # Plugins
 plugins:
