@@ -7,8 +7,6 @@ lesson: 11
 permalink: /courses/ai-requirements-engineering/11-srs-capstone/
 ---
 
-# Capstone: Produce the Software Requirements Specification
-
 ## Introduction
 
 Over ten lessons you built the parts of a specification: stakeholders, scope, elicited needs, functional and non-functional requirements, stories and use cases, acceptance criteria, logs of ambiguities and conflicts, and a traceability matrix.

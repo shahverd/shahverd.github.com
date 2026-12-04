@@ -7,8 +7,6 @@ lesson: 2
 permalink: /courses/ai-powered-software-security/02-threat-modeling/
 ---
 
-# Threat Modeling
-
 ## Introduction
 
 A security review of a finished system answers "what weaknesses exist?" Threat modeling answers an earlier and cheaper question: "what could go wrong, given how this system is designed?" It is a structured conversation about the system, and its output is a short list of threats, each with a decision.

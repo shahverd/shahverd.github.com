@@ -7,8 +7,6 @@ lesson: 8
 permalink: /courses/ai-requirements-engineering/08-ambiguity-and-conflict-detection/
 ---
 
-# Ambiguity, Gaps, and Conflict Detection
-
 ## Introduction
 
 By now you have a sizable set of requirements. Individually they may look fine; together they often hide problems: words that mean different things, requirements that contradict each other, and areas nobody covered.

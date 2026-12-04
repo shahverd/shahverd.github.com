@@ -7,8 +7,6 @@ lesson: 1
 permalink: /courses/ai-technical-documentation/01-technical-documentation-fundamentals/
 ---
 
-# Technical Documentation Fundamentals
-
 ## Introduction
 
 The release candidate from the previous course has passed its quality gates. Now imagine handing it over. A pilot customer's developer wants to send feedback to the API. A new engineer joins on Monday. An administrator wants to import a spreadsheet. An on-call engineer is paged at night.

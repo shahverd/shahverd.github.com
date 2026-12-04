@@ -7,8 +7,6 @@ lesson: 1
 permalink: /courses/ai-software-architecture/01-architecture-fundamentals/
 ---
 
-# Architecture Fundamentals: From Requirements to Structure
-
 ## Introduction
 
 Requirements describe what a system must do and how well. Architecture decides **how the system is structured so it can do that**. It determines the major building blocks, how they interact, where data lives, and which qualities are easy or hard to achieve.

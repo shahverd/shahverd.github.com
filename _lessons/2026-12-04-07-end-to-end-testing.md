@@ -7,8 +7,6 @@ lesson: 7
 permalink: /courses/ai-quality-engineering/07-end-to-end-testing/
 ---
 
-# End-to-End Testing
-
 ## Introduction
 
 End-to-end (E2E) tests drive the system the way a user does: through the browser or the public API, across all layers, with real components. They give the most realistic evidence that the product works. They are also the slowest, the most fragile, and the hardest to debug.

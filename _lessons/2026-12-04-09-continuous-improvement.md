@@ -7,8 +7,6 @@ lesson: 9
 permalink: /courses/ai-driven-software-operations/09-continuous-improvement/
 ---
 
-# Continuous Improvement
-
 ## Introduction
 
 A service that is only repaired when it breaks gets steadily worse: complexity grows, knowledge fades, small problems accumulate, and each incident teaches a lesson that nobody has time to apply. A service that is deliberately improved gets steadily better, and the team's life gets calmer as a result.

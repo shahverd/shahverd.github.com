@@ -7,8 +7,6 @@ lesson: 19
 permalink: /courses/debian-packaging/19-publishing-and-signing-repository/
 ---
 
-# Publishing and Signing the Repository
-
 A local aptly repository is not yet available to APT clients. To distribute packages, we need to publish it, generate repository metadata, and sign that metadata with a key trusted by clients.
 
 In this lesson, we will publish our Syspeek snapshot and understand the signing process.

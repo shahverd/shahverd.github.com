@@ -7,8 +7,6 @@ lesson: 11
 permalink: /courses/ai-product-discovery/11-discovery-dossier-and-capstone/
 ---
 
-# Capstone: Build the Product Discovery Dossier
-
 ## Introduction
 
 A discovery effort should end with a decision, not just a collection of workshop boards. The final dossier allows another person to understand the problem, inspect the evidence, challenge the assumptions, and see why the team recommends a particular next step.

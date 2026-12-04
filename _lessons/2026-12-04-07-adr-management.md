@@ -7,8 +7,6 @@ lesson: 7
 permalink: /courses/ai-technical-documentation/07-adr-management/
 ---
 
-# ADR Management
-
 ## Introduction
 
 Six months from now someone will ask, "Why do we process imports in a background queue instead of in the request?" If the answer lives only in the memory of someone who has left, the team will either re-argue the decision or reverse it without knowing what it protected.

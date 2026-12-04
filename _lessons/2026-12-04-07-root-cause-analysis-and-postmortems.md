@@ -7,8 +7,6 @@ lesson: 7
 permalink: /courses/ai-driven-software-operations/07-root-cause-analysis-and-postmortems/
 ---
 
-# Root Cause Analysis and Postmortems
-
 ## Introduction
 
 The incident is over. The easiest conclusion is "the engineer who deployed on Friday made a mistake." It feels satisfying, and it is almost always useless: the next engineer, under the same conditions, will make the same mistake. The valuable question is different: **what about our system allowed a reasonable person's reasonable action to cause this?**

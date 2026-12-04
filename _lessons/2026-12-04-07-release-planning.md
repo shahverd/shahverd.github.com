@@ -7,8 +7,6 @@ lesson: 7
 permalink: /courses/ai-devops-release-management/07-release-planning/
 ---
 
-# Release Planning
-
 ## Introduction
 
 If deployment is the mechanism, **release** is the decision to make something available to users, and everything around that decision: what is included, who needs to know, what must be true first, and who is watching afterward.

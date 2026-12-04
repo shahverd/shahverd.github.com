@@ -7,8 +7,6 @@ lesson: 3
 permalink: /courses/ai-devops-release-management/03-containerization/
 ---
 
-# Containerization
-
 ## Introduction
 
 "It works on my machine" has a precise cause: the application depends on things that differ between machines, such as the operating system, library versions, tools, and configuration. A container packages the application and its runtime dependencies into one portable unit, so that what runs in the pipeline is what runs in production.

@@ -7,8 +7,6 @@ lesson: 2
 permalink: /courses/ai-project-management/02-project-planning-and-roadmap/
 ---
 
-# Project Planning: Milestones, Roadmap, and Planning Horizons
-
 ## Introduction
 
 Planning is not predicting. It is deciding what to do, in what order, with what information, and what to check along the way. The right level of detail depends on how far ahead you are looking: the near future can be planned precisely; the far future should be stated as intentions and bets.

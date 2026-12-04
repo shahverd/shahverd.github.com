@@ -7,8 +7,6 @@ lesson: 1
 permalink: /courses/ai-software-development/01-ai-coding-assistants-and-the-development-workflow/
 ---
 
-# AI Coding Assistants and the Development Workflow
-
 ## Introduction
 
 You have a plan: a backlog, a first sprint, a risk register. Now someone has to write the code. Many teams reach for an AI coding assistant at this point, and many are surprised twice: first by how much it can do, and then by how confidently it can be wrong.

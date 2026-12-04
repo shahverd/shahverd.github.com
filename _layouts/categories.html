@@ -1,23 +1,79 @@
 ---
-title: "Categories"
 layout: default
-permalink: "/categories.html"
 ---
+{% assign visible_notes = site.posts | where_exp: "post", "post.hidden != true" %}
+{% assign sorted_categories = site.categories | sort %}
+{% assign visible_category_count = 0 %}
+{% assign categorized_note_count = 0 %}
+{% for category in sorted_categories %}
+  {% assign category_posts = category[1] | where_exp: "post", "post.hidden != true" %}
+  {% if category_posts.size > 0 %}
+    {% assign visible_category_count = visible_category_count | plus: 1 %}
+    {% assign categorized_note_count = categorized_note_count | plus: category_posts.size %}
+  {% endif %}
+{% endfor %}
 
-<div class="row listrecent">
-{% for category in site.categories %}
-<div class="section-title col-md-12 mt-4">
-<h2 id="{{ category[0] | replace: " ","-" }}">Category <span class="text-capitalize">{{ category[0] }}</span></h2>
-</div>
-{% assign pages_list = category[1] %}
-{% for post in pages_list %}
-{% if post.title != null %}
-{% if group == null or group == post.group %}
-{% include postbox.html %}
-{% endif %}
-{% endif %}
-{% endfor %}
-{% assign pages_list = nil %}
-{% assign group = nil %}
-{% endfor %}
-</div>
+<section class="categories-page">
+  <header class="categories-hero">
+    <div class="categories-hero-copy">
+      <span class="categories-eyebrow">EXPLORE THE ARCHIVE</span>
+      <h1>Browse by category<span>.</span></h1>
+      <p>Explore the blog archive by subject. Each category brings together notes and articles around a shared area of interest.</p>
+    </div>
+    <div class="categories-hero-stats" aria-label="Category archive statistics">
+      <div><strong>{{ visible_category_count }}</strong><span>Categories</span></div>
+      <div><strong>{{ visible_notes.size }}</strong><span>Published notes</span></div>
+    </div>
+  </header>
+
+  <nav class="categories-directory" aria-label="Browse categories">
+    <div class="categories-directory-heading">
+      <span class="categories-eyebrow">CATEGORY INDEX</span>
+      <span>{{ visible_category_count }} categories</span>
+    </div>
+    <div class="categories-chip-list">
+      {% for category in sorted_categories %}
+        {% assign category_posts = category[1] | where_exp: "post", "post.hidden != true" %}
+        {% if category_posts.size > 0 %}
+          <a class="categories-chip" href="#{{ category[0] | slugify }}">
+            <span>{{ category[0] | replace: "-", " " }}</span><small>{{ category_posts.size }}</small>
+          </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </nav>
+
+  <div class="categories-results-heading">
+    <span class="categories-eyebrow">THE COLLECTION</span>
+    <h2>Notes by category</h2>
+  </div>
+
+  <div class="categories-sections">
+    {% for category in sorted_categories %}
+      {% assign category_posts = category[1] | where_exp: "post", "post.hidden != true" | sort: "date" | reverse %}
+      {% if category_posts.size > 0 %}
+        <section class="category-section" id="{{ category[0] | slugify }}">
+          <header class="category-section-header">
+            <div><span class="categories-eyebrow">CATEGORY</span><h3>{{ category[0] | replace: "-", " " }}</h3></div>
+            <span class="category-section-count">{{ category_posts.size }} {% if category_posts.size == 1 %}note{% else %}notes{% endif %}</span>
+          </header>
+          <div class="category-note-list">
+            {% for post in category_posts %}
+              <article class="category-note-item">
+                <div class="category-note-main">
+                  <h4><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h4>
+                  {% if post.description %}<p>{{ post.description | strip_html | truncate: 180 }}</p>{% endif %}
+                  <div class="category-note-meta">
+                    {% if post.date %}<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>{% endif %}
+                    {% if post.tags and post.tags.size > 0 %}<span>{{ post.tags | join: " · " }}</span>{% endif %}
+                  </div>
+                </div>
+                <a class="category-note-arrow" href="{{ post.url | relative_url }}" aria-label="Read {{ post.title }}">↗</a>
+              </article>
+            {% endfor %}
+          </div>
+        </section>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>

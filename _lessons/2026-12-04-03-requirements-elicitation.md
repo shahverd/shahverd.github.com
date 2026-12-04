@@ -7,8 +7,6 @@ lesson: 3
 permalink: /courses/ai-requirements-engineering/03-requirements-elicitation/
 ---
 
-# Requirements Elicitation: Interviews, Workshops, and Observation
-
 ## Introduction
 
 Stakeholders rarely hand you requirements. They describe pain, preferences, workarounds, and solutions they have seen elsewhere. **Elicitation** is the work of drawing out underlying needs, separating them from proposed solutions, and recording them with their sources.

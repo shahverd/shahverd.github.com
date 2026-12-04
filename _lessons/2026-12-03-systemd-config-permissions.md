@@ -7,8 +7,6 @@ lesson: 13
 permalink: /courses/debian-packaging/13-systemd-config-permissions/
 ---
 
-# systemd, Configuration, and Permissions
-
 A Debian package must install files in appropriate locations and assign sensible permissions. Some packages also install configuration files or systemd units.
 
 Syspeek is a command-line utility, not a background service. That distinction matters: we should not create a systemd service simply because packaging supports one.

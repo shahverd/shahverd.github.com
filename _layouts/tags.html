@@ -1,23 +1,73 @@
 ---
-title: "Tags"
 layout: default
-permalink: "/tags.html"
 ---
+{% assign visible_notes = site.posts | where_exp: "post", "post.hidden != true" %}
+{% assign sorted_tags = site.tags | sort %}
+{% assign visible_tag_count = 0 %}
+{% for tag in sorted_tags %}
+  {% assign tag_posts = tag[1] | where_exp: "post", "post.hidden != true" %}
+  {% if tag_posts.size > 0 %}{% assign visible_tag_count = visible_tag_count | plus: 1 %}{% endif %}
+{% endfor %}
 
-<div class="row listrecent">
-{% for tag in site.tags %}
-<div class="section-title col-md-12 mt-4">
-<h2 id="{{ tag[0] | replace: " ","-" }}">Tag <span class="text-capitalize">{{ tag[0] }}</span></h2>
-</div>
-{% assign pages_list = tag[1] %}
-{% for post in pages_list %}
-{% if post.title != null %}
-{% if group == null or group == post.group %}
-{% include postbox.html %}
-{% endif %}
-{% endif %}
-{% endfor %}
-{% assign pages_list = nil %}
-{% assign group = nil %}
-{% endfor %}
-</div>
+<section class="tags-page">
+  <header class="tags-hero">
+    <div class="tags-hero-copy">
+      <span class="tags-eyebrow">EXPLORE THE ARCHIVE</span>
+      <h1>Browse by topic<span>.</span></h1>
+      <p>Explore notes and ideas through the topics they share. Choose a tag to jump directly to its articles.</p>
+    </div>
+    <div class="tags-hero-stats" aria-label="Archive statistics">
+      <div><strong>{{ visible_notes.size }}</strong><span>Published notes</span></div>
+      <div><strong>{{ visible_tag_count }}</strong><span>Topics</span></div>
+    </div>
+  </header>
+
+  <nav class="tags-directory" aria-label="Browse topics">
+    <div class="tags-directory-heading">
+      <span class="tags-eyebrow">TOPIC INDEX</span>
+      <span>{{ visible_tag_count }} topics</span>
+    </div>
+    <div class="tags-chip-list">
+      {% for tag in sorted_tags %}
+        {% assign tag_posts = tag[1] | where_exp: "post", "post.hidden != true" %}
+        {% if tag_posts.size > 0 %}
+          <a class="tags-chip" href="#{{ tag[0] | slugify }}"><span>{{ tag[0] }}</span><small>{{ tag_posts.size }}</small></a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </nav>
+
+  <div class="tags-results-heading">
+    <span class="tags-eyebrow">THE COLLECTION</span>
+    <h2>Notes by topic</h2>
+  </div>
+
+  <div class="tags-sections">
+    {% for tag in sorted_tags %}
+      {% assign tag_posts = tag[1] | where_exp: "post", "post.hidden != true" | sort: "date" | reverse %}
+      {% if tag_posts.size > 0 %}
+        <section class="tag-section" id="{{ tag[0] | slugify }}">
+          <header class="tag-section-header">
+            <div><span class="tags-eyebrow">TOPIC</span><h3>{{ tag[0] }}</h3></div>
+            <span class="tag-section-count">{{ tag_posts.size }} {% if tag_posts.size == 1 %}note{% else %}notes{% endif %}</span>
+          </header>
+          <div class="tag-note-list">
+            {% for post in tag_posts %}
+              <article class="tag-note-item">
+                <div class="tag-note-main">
+                  <h4><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h4>
+                  {% if post.description %}<p>{{ post.description | strip_html | truncate: 180 }}</p>{% endif %}
+                  <div class="tag-note-meta">
+                    {% if post.date %}<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>{% endif %}
+                    {% if post.categories and post.categories.size > 0 %}<span>{{ post.categories | join: " · " }}</span>{% endif %}
+                  </div>
+                </div>
+                <a class="tag-note-arrow" href="{{ post.url | relative_url }}" aria-label="Read {{ post.title }}">↗</a>
+              </article>
+            {% endfor %}
+          </div>
+        </section>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>

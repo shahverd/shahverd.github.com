@@ -7,8 +7,6 @@ lesson: 8
 permalink: /courses/ai-quality-engineering/08-test-automation/
 ---
 
-# Test Automation and the Pipeline
-
 ## Introduction
 
 An automated test that no one runs, or that fails at random, is worse than no test: it costs time and teaches the team to ignore red builds. Automation is not just writing tests in code; it is building a **reliable feedback system** that tells the team quickly and trustworthily whether a change is safe.

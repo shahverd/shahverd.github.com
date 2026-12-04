@@ -70,9 +70,6 @@ By the end, you will have **Architecture Documentation** for SignalDesk (or your
 9. Cross-cutting concern decisions (security, observability, deployment).
 10. A reviewed architecture document ready to guide planning and implementation.
 
-## Curriculum
-
-Work through the lessons in order. Each lesson adds a concrete artifact to the architecture documentation.
 
 ## Definition of done
 

@@ -7,8 +7,6 @@ lesson: 20
 permalink: /courses/debian-packaging/20-installing-and-updating-syspeek/
 ---
 
-# Installing and Updating Syspeek
-
 We have built Syspeek, created a local APT repository with aptly, and published signed repository metadata.
 
 In this final lesson, we will configure a Debian client to trust the repository, install Syspeek through APT, and understand how users receive future updates.

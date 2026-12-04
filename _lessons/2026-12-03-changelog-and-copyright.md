@@ -7,8 +7,6 @@ lesson: 8
 permalink: /courses/debian-packaging/08-changelog-and-copyright/
 ---
 
-# Changelog and Copyright
-
 Debian packages carry a version history and licensing information. These are not decorative documents: package managers, maintainers, and users rely on them to understand what changed and under which terms the software may be distributed.
 
 In this lesson, we will create `debian/changelog` and `debian/copyright` for Syspeek.

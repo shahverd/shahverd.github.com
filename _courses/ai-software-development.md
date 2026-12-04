@@ -67,9 +67,6 @@ By the end, you will have a **Working Software Product** increment for SignalDes
 8. A team policy for AI-assisted development.
 9. A release-candidate tag, a demo script, and a short handoff note for quality engineering.
 
-## Curriculum
-
-Work through the lessons in order. Each lesson adds a concrete artifact to the project.
 
 ## Definition of done
 

@@ -7,8 +7,6 @@ lesson: 3
 permalink: /courses/ai-project-management/03-work-breakdown-structure/
 ---
 
-# Work Breakdown Structure (WBS)
-
 ## Introduction
 
 A project is too big to estimate, assign, or track as one thing. A **work breakdown structure (WBS)** decomposes the total scope into smaller, manageable pieces, hierarchically, until each piece can be understood, estimated, and owned.

@@ -7,8 +7,6 @@ lesson: 18
 permalink: /courses/debian-packaging/18-creating-repository-with-aptly/
 ---
 
-# Creating a Repository with aptly
-
 `aptly` is a tool for managing Debian repositories. It can create local repositories, manage package snapshots, publish repository metadata, and sign published repositories.
 
 In this lesson, we will install aptly, create a local repository, and add our Syspeek package.

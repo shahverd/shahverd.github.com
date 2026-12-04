@@ -7,8 +7,6 @@ lesson: 14
 permalink: /courses/debian-packaging/14-patches-and-source-management/
 ---
 
-# Patches and Source Management
-
 Debian maintainers sometimes need to modify upstream source code to fix bugs, adapt software to Debian, or make builds work on a particular platform.
 
 The `3.0 (quilt)` source format provides a structured way to maintain such changes.

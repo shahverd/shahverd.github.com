@@ -7,8 +7,6 @@ lesson: 9
 permalink: /courses/ai-product-discovery/09-mvp-scope-and-prioritization/
 ---
 
-# MVP Scope and Evidence-Based Prioritization
-
 ## Introduction
 
 An MVP is not a low-quality version of the imagined final product. It is the smallest coherent product experience that can deliver a meaningful outcome and test the assumptions that matter.

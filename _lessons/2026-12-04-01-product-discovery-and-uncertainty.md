@@ -7,8 +7,6 @@ lesson: 1
 permalink: /courses/ai-product-discovery/01-product-discovery-and-uncertainty/
 ---
 
-# Product Discovery: Reduce Uncertainty Before Building
-
 ## Introduction
 
 A product idea is not a product strategy. It is a collection of beliefs about a problem, a group of people, a possible solution, and a reason someone might adopt or pay for it. Product discovery makes those beliefs explicit and tests them before a team commits to a roadmap.

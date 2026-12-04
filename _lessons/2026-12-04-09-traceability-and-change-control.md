@@ -7,8 +7,6 @@ lesson: 9
 permalink: /courses/ai-requirements-engineering/09-traceability-and-change-control/
 ---
 
-# Requirements Traceability and Change Control
-
 ## Introduction
 
 Requirements change. Markets move, stakeholders learn, and engineering discovers constraints. The goal is not to prevent change but to make it visible, assessed, and deliberate.

@@ -71,9 +71,6 @@ By the end, you will have a **Production Deployment Pipeline** for SignalDesk (o
 10. An infrastructure and pipeline cost and efficiency review.
 11. A production readiness assessment for the release candidate.
 
-## Curriculum
-
-Work through the lessons in order. Each lesson adds a concrete artifact to the pipeline.
 
 ## Definition of done
 

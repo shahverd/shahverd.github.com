@@ -7,8 +7,6 @@ lesson: 10
 permalink: /courses/debian-packaging/10-building-first-deb/
 ---
 
-# Building the First DEB Package
-
 We now have the basic Debian metadata and build instructions. It is time to put them together and create our first binary package.
 
 In this lesson, we will check the build dependencies, build Syspeek, inspect the generated `.deb`, and install it locally for testing.

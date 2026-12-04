@@ -4,20 +4,50 @@ title: Books
 permalink: /books/
 ---
 
-<section class="featured-posts">
-    <div class="section-title">
-        <h2><span>Books</span> </h2>
+{% assign books = site.books | where_exp: "book", "book.hidden != true" | sort: 'date' | reverse %}
+
+<section class="books-page">
+  <header class="books-hero">
+    <div class="books-hero-copy">
+      <p class="books-kicker">THE READING SHELF</p>
+      <h1>A library of ideas<br>worth spending time with.</h1>
+      <p class="books-intro">A growing collection of fiction, philosophy, science, history, and books about the world we have made.</p>
     </div>
-    <div class="row">
+    <div class="books-hero-count" aria-label="Number of books">
+      <strong>{{ books.size }}</strong>
+      <span>BOOKS<br>IN THE LIBRARY</span>
+    </div>
+  </header>
 
-    {% assign posts = site.books | sort: 'last_updated' | reverse %}
-    {% for post in posts %}
+  <div class="books-shelf-heading">
+    <div>
+      <p class="books-kicker">THE COLLECTION</p>
+      <h2>Browse the library</h2>
+    </div>
+    <span>{{ books.size }} titles</span>
+  </div>
 
-       {% if post.hidden == false %}
-       {% include featuredbox_book.html %}
-       {% endif %}
-
+  <div class="books-grid">
+    {% for book in books %}
+      {% assign book_author = book.book_author | default: book.author %}
+      <article class="books-item">
+        <a class="books-cover" href="{{ book.url | relative_url }}" aria-label="Read about {{ book.title }}">
+          {% if book.image %}
+            {% if book.image contains '://' %}
+              <img src="{{ book.image }}" alt="Cover of {{ book.title }}" loading="lazy">
+            {% else %}
+              <img src="{{ book.image | relative_url }}" alt="Cover of {{ book.title }}" loading="lazy">
+            {% endif %}
+          {% else %}
+            <span class="books-cover-placeholder">{{ book.title }}</span>
+          {% endif %}
+        </a>
+        <div class="books-caption">
+          <h3><a href="{{ book.url | relative_url }}">{{ book.title }}</a></h3>
+          {% if book_author %}<p>{{ book_author }}</p>{% endif %}
+          {% if book.book_date %}<span class="books-year">{{ book.book_date }}</span>{% endif %}
+        </div>
+      </article>
     {% endfor %}
-
-    </div>
+  </div>
 </section>

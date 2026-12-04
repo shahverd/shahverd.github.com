@@ -7,8 +7,6 @@ lesson: 5
 permalink: /courses/ai-project-management/05-backlog-and-sprint-planning/
 ---
 
-# Backlog Management and Sprint Planning
-
 ## Introduction
 
 The product backlog is the single ordered list of what the team might do. Sprint planning picks a portion of it, forms a goal, and decides how to start. When these two practices work, the team always knows what is most important and what it is committing to now. When they do not, the backlog becomes a graveyard of wishes and sprints become lists of unrelated tickets.

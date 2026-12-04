@@ -4,178 +4,103 @@ disqus: false
 archive: false
 post_class: post-template
 ---
+{% assign author = site.authors[page.author] %}
+<article class="note-detail-page">
+  <nav class="note-breadcrumbs" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span>
+    <a href="{{ '/notes/' | relative_url }}">Notes</a><span aria-hidden="true">/</span>
+    <span>{{ page.categories | first | default: 'Article' }}</span>
+  </nav>
 
-<!-- Begin Article
-================================================== -->
-<div class="container">
-    <div class="row">
-
-        <!-- Post Share -->
-        <div class="col-md-2 pl-0 post_share">
-            {% include share.html %}
-        </div>
-
-        <!-- Post -->
-        {% assign author = site.authors[page.author] %}
-
-        <div class="col-md-9 flex-first flex-md-unordered">
-            <div class="mainheading">
-
-                <!-- Author Box -->
-                {% if page.author %}
-                <div class="row post-top-meta">
-                    <div class="col-xs-12 col-md-3 col-lg-2 text-center text-md-left mb-4 mb-md-0">
-                        {% if author.avatar %}
-                        <img class="author-thumb" src="{{site.baseurl}}/{{ author.avatar }}" alt="{{ author.display_name }}">
-                        {% else %}
-                        <img class="author-thumb" src="https://www.gravatar.com/avatar/{{ author.gravatar }}?s=250&d=mm&r=x" alt="{{ author.display_name }}">
-                        {% endif %}
-                    </div>
-                    <div class="col-xs-12 col-md-9 col-lg-10 text-center text-md-left">
-                        <a target="_blank" class="link-dark" href="{{ author.web }}">{{ author.display_name }}</a><a target="_blank" href="{{ author.twitter }}" class="btn follow">Follow</a>
-                        <span class="author-description">{{ author.description }}</span>
-                    </div>
-                </div>
-                {% endif %}
-
-                <!-- Post Title -->
-                <h1 class="posttitle">{{ page.title }}</h1>
-
-            </div>
-
-            <!-- Adsense if enabled from _config.yml (change your pub id and slot) -->
-            {% if site.adsense == "enabled" %}
-                {% include adsense-under-header.html %}
-            {% endif %}
-            <!-- End Adsense -->
-
-            <!-- Post Featured Image -->
-            {% if page.image %}
-
-            {% if site.lazyimages == "enabled" %}
-            <img class="featured-image img-fluid lazyimg" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAACCAQAAAA3fa6RAAAADklEQVR42mNkAANGCAUAACMAA2w/AMgAAAAASUVORK5CYII=" data-src="{% if page.image contains "://" %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" alt="{{ page.title }}">
-            {% else %}
-            <img class="featured-image img-fluid" src="{% if page.image contains "://" %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" alt="{{ page.title }}">
-            {% endif %}
-
-            {% endif %}
-            <!-- End Featured Image -->
-
-            <!-- Post Content -->
-            <div class="article-post">
-                <!-- Toc if any -->
-                {% if page.toc %}
-                    {% if page.beforetoc %}
-                        <p><em>{{page.beforetoc}}</em></p>
-                    {% endif %}
-                    <div class="toc mt-4 mb-4 lead">
-                        <h3 class="font-weight-bold">Summary</h3>
-                        {% include toc.html html=content %}
-                    </div>
-                {% endif %}
-                <!-- End Toc -->
-                {{content}}
-            </div>
-
-            <!-- Rating -->
-            {% if page.rating %}
-            <div class="rating mb-4 d-flex align-items-center">
-                <strong class="mr-1">Rating:</strong> {% include star_rating.html %}
-            </div>
-            {% endif %}
-
-            <!-- Post Date -->
-            <p>
-            <small>
-                <span class="post-date"><time class="post-date" datetime="{{ page.date | date:"%Y-%m-%d" }}">{{ page.date | date_to_string }}</time></span>           
-                {% if page.last_modified_at %}
-                (Updated: <time datetime="{{ page.last_modified_at | date_to_xmlschema }}" itemprop="dateModified">{{ page.last_modified_at | date: "%b %-d, %Y" }}</time>)
-                {% endif %}
-                </small>
-            </p>
-
-            <!-- Post Categories -->
-            <div class="after-post-cats">
-                <ul class="tags mb-4">
-                    {% assign sortedCategories = page.categories | sort %}
-                    {% for category in sortedCategories %}
-                    <li>
-                        <a class="smoothscroll" href="{{site.baseurl}}/categories#{{ category | replace: " ","-" }}">{{ category }}</a>
-                    </li>
-                    {% endfor %}
-                </ul>
-            </div>
-            <!-- End Categories -->
-
-            <!-- Post Tags -->
-            <div class="after-post-tags">
-                <ul class="tags">
-                    {% assign sortedTags = page.tags | sort %}
-                    {% for tag in sortedTags %}
-                    <li>
-                        <a class="smoothscroll" href="{{site.baseurl}}/tags#{{ tag | replace: " ","-" }}">#{{ tag }}</a>
-                    </li>
-                    {% endfor %}
-                </ul>
-            </div>
-            <!-- End Tags -->
-
-            <!-- Prev/Next -->
-            <div class="row PageNavigation d-flex justify-content-between font-weight-bold">
-            {% if page.previous.url %}
-            <a class="prev d-block col-md-6" href="{{ site.baseurl }}/{{page.previous.url}}"> &laquo; {{page.previous.title}}</a>
-            {% endif %}
-            {% if page.next.url %}
-            <a class="next d-block col-md-6 text-lg-right" href="{{page.next.url}}">{{page.next.title}} &raquo; </a>
-            {% endif %}
-            <div class="clearfix"></div>
-            </div>
-            <!-- End Categories -->
-
-        </div>
-        <!-- End Post -->
-
+  <header class="note-detail-header">
+    <div class="note-detail-kicker">
+      {% if page.categories and page.categories.size > 0 %}
+        {% for category in page.categories limit:2 %}<span>{{ category }}</span>{% endfor %}
+      {% else %}<span>NOTE</span>{% endif %}
     </div>
-</div>
-<!-- End Article
-================================================== -->
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="note-detail-deck">{{ page.description }}</p>{% endif %}
 
-<!-- Begin Comments
-================================================== -->
+    <div class="note-detail-byline">
+      {% if author.gravatar %}
+        <img src="https://www.gravatar.com/avatar/{{ author.gravatar }}?s=112&d=identicon&r=x" alt="{{ author.display_name | default: author.name }}" class="note-author-avatar">
+      {% elsif author.avatar %}
+        <img src="{{ author.avatar | relative_url }}" alt="{{ author.display_name | default: author.name }}" class="note-author-avatar">
+      {% endif %}
+      <div class="note-author-copy">
+        <strong>{{ author.display_name | default: author.name | default: site.name }}</strong>
+        <span>
+          <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+          {% if page.last_modified_at %}<span aria-hidden="true"> · </span>Updated {{ page.last_modified_at | date: "%b %-d, %Y" }}{% endif %}
+          {% assign words = content | number_of_words %}
+          {% assign reading_minutes = words | divided_by: 200.0 | ceil %}
+          <span aria-hidden="true"> · </span>{{ reading_minutes | at_least: 1 }} min read
+        </span>
+      </div>
+      <div class="note-share-links" aria-label="Share this note">
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">in</a>
+        <a href="https://twitter.com/intent/tweet?text={{ page.title | url_encode }}&url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener" aria-label="Share on X">𝕏</a>
+      </div>
+    </div>
+  </header>
+
+  {% if page.image %}
+    <figure class="note-detail-featured">
+      <img src="{% if page.image contains '://' %}{{ page.image }}{% else %}{{ page.image | relative_url }}{% endif %}" alt="{{ page.title }}" loading="eager">
+    </figure>
+  {% endif %}
+
+  <div class="note-detail-layout{% if page.toc %} has-toc{% endif %}">
+    <div class="note-detail-main">
+      {% if page.toc %}
+        <aside class="note-detail-toc">
+          <div class="note-detail-toc-label">IN THIS ARTICLE</div>
+          {% if page.beforetoc %}<p>{{ page.beforetoc }}</p>{% endif %}
+          {% include toc.html html=content %}
+        </aside>
+      {% endif %}
+
+      {% if site.adsense == "enabled" %}{% include adsense-under-header.html %}{% endif %}
+
+      <div class="note-article-content">
+        {{ content }}
+      </div>
+
+      {% if page.rating %}
+        <div class="note-rating"><strong>Rating</strong>{% include star_rating.html %}</div>
+      {% endif %}
+
+      <div class="note-taxonomy">
+        {% if page.tags and page.tags.size > 0 %}
+          <div><span class="note-taxonomy-label">TAGS</span>{% assign sortedTags = page.tags | sort %}{% for tag in sortedTags %}<a href="{{ '/tags' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a>{% endfor %}</div>
+        {% endif %}
+        {% if page.categories and page.categories.size > 0 %}
+          <div><span class="note-taxonomy-label">FILED UNDER</span>{% assign sortedCategories = page.categories | sort %}{% for category in sortedCategories %}<a href="{{ '/categories' | relative_url }}#{{ category | slugify }}">{{ category }}</a>{% endfor %}</div>
+        {% endif %}
+      </div>
+
+      <nav class="note-post-navigation" aria-label="Post navigation">
+        {% if page.previous.url %}<a class="note-nav-item note-nav-previous" href="{{ page.previous.url | relative_url }}"><span>PREVIOUS NOTE</span><strong>{{ page.previous.title }}</strong></a>{% endif %}
+        {% if page.next.url %}<a class="note-nav-item note-nav-next" href="{{ page.next.url | relative_url }}"><span>NEXT NOTE</span><strong>{{ page.next.title }}</strong></a>{% endif %}
+      </nav>
+    </div>
+
+    <aside class="note-detail-sidebar">
+      <section class="note-sidebar-card note-author-card">
+        {% if author.gravatar %}<img src="https://www.gravatar.com/avatar/{{ author.gravatar }}?s=144&d=identicon&r=x" alt="{{ author.display_name | default: author.name }}" class="note-sidebar-avatar">{% endif %}
+        <div class="note-sidebar-eyebrow">ABOUT THE AUTHOR</div>
+        <h2>{{ author.display_name | default: author.name | default: site.name }}</h2>
+        {% if author.description %}<p>{{ author.description }}</p>{% endif %}
+        {% if author.web %}<a href="{{ author.web }}" target="_blank" rel="noopener">More about me <span aria-hidden="true">↗</span></a>{% endif %}
+      </section>
+      <section class="note-sidebar-card note-back-card">
+        <span class="note-back-icon" aria-hidden="true">←</span>
+        <div><div class="note-sidebar-eyebrow">KEEP EXPLORING</div><h2>More ideas and notes</h2><p>Browse other articles on technology, engineering and ideas.</p><a href="{{ '/notes/' | relative_url }}">Explore all notes <span aria-hidden="true">→</span></a></div>
+      </section>
+    </aside>
+  </div>
+</article>
+
 {% if page.comments != false %}
-    <div class="container">
-        <div id="comments" class="row justify-content-center mb-5">
-            <div class="col-md-8">
-                {% include disqus.html %}
-            </div>
-        </div>
-    </div>
-{% endif %}
-<!--End Comments
-================================================== -->
-
-<!-- Review with LD-JSON, adapt it for your needs if you like, but make sure you test the generated HTML source code first: 
-https://search.google.com/structured-data/testing-tool/u/0/
-================================================== -->
-{% if page.rating %}
-<script type="application/ld+json">
-{
-  "@context": "http://schema.org/",
-  "@type": "Review",
-  "itemReviewed": {
-    "@type": "Thing",
-    "name": "{{ page.title }}"
-  },
-  "author": {
-    "@type": "Person",
-    "name": "{{ author.display_name }}"
-  },
-  "datePublished": "{{ page.date | date:"%Y-%m-%d" }}",
-  "reviewRating": {
-    "@type": "Rating",
-    "ratingValue": "{{ page.rating }}",
-    "bestRating": "5"
-  }
-}
-</script>
+  <section class="note-comments-wrap"><div id="comments" class="note-comments"><div class="note-sidebar-eyebrow">JOIN THE CONVERSATION</div>{% include disqus.html %}</div></section>
 {% endif %}

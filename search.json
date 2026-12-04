@@ -1,0 +1,25 @@
+---
+layout: null
+sitemap: false
+---
+{% assign search_documents = site.pages | concat: site.posts | concat: site.books | concat: site.courses | concat: site.lessons %}
+[
+{% assign first_item = true %}
+{% for doc in search_documents %}
+  {% assign should_index = true %}
+  {% if doc.hidden == true or doc.title == nil or doc.url == nil %}{% assign should_index = false %}{% endif %}
+  {% if doc.url contains '/assets/' or doc.url contains 'search.json' or doc.url contains '/tag/' or doc.url contains '/category/' %}{% assign should_index = false %}{% endif %}
+  {% if should_index %}
+    {% unless first_item %},{% endunless %}
+    {
+      "title": {{ doc.title | strip_html | strip_newlines | jsonify }},
+      "url": {{ doc.url | relative_url | jsonify }},
+      "description": {{ doc.description | default: doc.excerpt | strip_html | strip_newlines | jsonify }},
+      "tags": {{ doc.tags | join: ' ' | jsonify }},
+      "categories": {{ doc.categories | join: ' ' | jsonify }},
+      "content": {{ doc.content | strip_html | strip_newlines | jsonify }}
+    }
+    {% assign first_item = false %}
+  {% endif %}
+{% endfor %}
+]

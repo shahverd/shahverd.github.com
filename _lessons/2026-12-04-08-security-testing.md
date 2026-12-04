@@ -7,8 +7,6 @@ lesson: 8
 permalink: /courses/ai-powered-software-security/08-security-testing/
 ---
 
-# Security Testing
-
 ## Introduction
 
 A control that has never been tested is an assumption. The threat model says that one customer cannot read another's data; the architecture says that a central layer enforces it; a review found no gaps. But has anyone actually tried to read another tenant's record with a valid account of their own? Security testing replaces belief with evidence.

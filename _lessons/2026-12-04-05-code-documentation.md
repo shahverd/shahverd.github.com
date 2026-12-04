@@ -7,8 +7,6 @@ lesson: 5
 permalink: /courses/ai-technical-documentation/05-code-documentation/
 ---
 
-# Code Documentation
-
 ## Introduction
 
 Code tells the machine what to do and tells people what the code does. It rarely tells them **why**, what was ruled out, what must not change, or what the caller is allowed to assume. Code documentation fills exactly that gap.

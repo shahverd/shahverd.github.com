@@ -7,8 +7,6 @@ lesson: 8
 permalink: /courses/ai-technical-documentation/08-readme-and-developer-guides/
 ---
 
-# README and Developer Guides
-
 ## Introduction
 
 A new engineer's first day is a documentation test. Can they clone the repository, run the application and the tests, understand where things live, and make a small change, all without interrupting a colleague?

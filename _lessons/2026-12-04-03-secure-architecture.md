@@ -7,8 +7,6 @@ lesson: 3
 permalink: /courses/ai-powered-software-security/03-secure-architecture/
 ---
 
-# Secure Architecture
-
 ## Introduction
 
 Some security problems cannot be fixed with a patch. If every endpoint is responsible for remembering to check which organization a record belongs to, someone will forget. If a service account can read the whole database, one compromised container exposes everything. These are architectural weaknesses, and the cheapest time to fix them is during design.

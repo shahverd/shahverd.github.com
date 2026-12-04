@@ -7,8 +7,6 @@ lesson: 8
 permalink: /courses/ai-devops-release-management/08-version-management/
 ---
 
-# Version Management
-
 ## Introduction
 
 "Which version is running in production?" should have a one-line answer. "What changed between the version before and this one?" should have another. "Which commit produced this image?" a third.

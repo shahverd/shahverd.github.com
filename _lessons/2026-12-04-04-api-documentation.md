@@ -7,8 +7,6 @@ lesson: 4
 permalink: /courses/ai-technical-documentation/04-api-documentation/
 ---
 
-# API Documentation
-
 ## Introduction
 
 For an integrating developer, the documentation **is** the product. They cannot ask the team, read the source, or attend a design meeting. They have a text editor, an API key, and perhaps an hour of patience.

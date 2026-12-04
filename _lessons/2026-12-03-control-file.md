@@ -7,8 +7,6 @@ lesson: 7
 permalink: /courses/debian-packaging/07-control-file/
 ---
 
-# The Debian Control File
-
 The `debian/control` file is one of the most important files in a Debian package. It describes the source package, the binary packages produced from it, and the dependencies required to build and install them.
 
 In this lesson, we will write the first control file for Syspeek.

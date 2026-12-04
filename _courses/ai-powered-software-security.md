@@ -70,9 +70,6 @@ By the end, you will have a **Security Assessment** for SignalDesk (or your own 
 9. A remediation plan, risk acceptances, and a disclosure and reporting process.
 10. A consolidated Security Assessment with a recommendation and residual risks.
 
-## Curriculum
-
-Work through the lessons in order. Each lesson adds a concrete artifact to the assessment.
 
 ## Definition of done
 

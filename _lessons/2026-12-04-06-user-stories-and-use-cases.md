@@ -7,8 +7,6 @@ lesson: 6
 permalink: /courses/ai-requirements-engineering/06-user-stories-and-use-cases/
 ---
 
-# User Stories and Use Cases
-
 ## Introduction
 
 "The system shall..." statements are precise but can lose the human context. User stories and use cases keep the user's goal in view. They complement, rather than replace, formal requirements.

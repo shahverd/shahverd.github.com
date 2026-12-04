@@ -7,8 +7,6 @@ lesson: 5
 permalink: /courses/ai-software-architecture/05-database-and-data-architecture/
 ---
 
-# Database and Data Architecture
-
 ## Introduction
 
 Code can be rewritten; data is migrated, retained, audited, and sometimes legally required to be deleted. Data decisions therefore tend to outlive and constrain almost everything else. A weak data design causes slow queries, awkward features, privacy failures, and painful migrations.

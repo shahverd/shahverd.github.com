@@ -7,8 +7,6 @@ lesson: 7
 permalink: /courses/ai-software-architecture/07-scalability-and-performance/
 ---
 
-# Scalability and Performance
-
 ## Introduction
 
 **Performance** is how fast a system responds under a given load. **Scalability** is how well it maintains acceptable performance as load grows, and at what cost.

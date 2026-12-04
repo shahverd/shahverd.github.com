@@ -7,8 +7,6 @@ lesson: 4
 permalink: /courses/ai-driven-software-operations/04-logs-metrics-and-traces/
 ---
 
-# Logs, Metrics, and Traces
-
 ## Introduction
 
 Each of the three signals answers a different kind of question. Metrics tell you **how much and how fast** across everything. Logs tell you **what happened** in detail. Traces tell you **where the time and failures were** in one request's journey. Teams that rely on only one signal investigate slowly: they grep logs for patterns a metric would show in seconds, or stare at graphs for causes only a trace would reveal.

@@ -7,8 +7,6 @@ lesson: 2
 permalink: /courses/ai-devops-release-management/02-cicd-fundamentals/
 ---
 
-# CI/CD Fundamentals
-
 ## Introduction
 
 Continuous integration (CI) means every change is merged into the shared codebase frequently and verified automatically. Continuous delivery (CD) means every verified change is always in a state that could be released. Continuous deployment goes one step further and releases every passing change automatically.

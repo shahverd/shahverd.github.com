@@ -69,9 +69,6 @@ By the end, you will have a **Quality Assurance Strategy** for SignalDesk (or yo
 9. A defect management process with severity definitions and root-cause analysis.
 10. Quality metrics and a release readiness checklist.
 
-## Curriculum
-
-Work through the lessons in order. Each lesson adds a concrete artifact to the strategy.
 
 ## Definition of done
 

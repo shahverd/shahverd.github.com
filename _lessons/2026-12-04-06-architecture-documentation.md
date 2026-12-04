@@ -7,8 +7,6 @@ lesson: 6
 permalink: /courses/ai-technical-documentation/06-architecture-documentation/
 ---
 
-# Architecture Documentation
-
 ## Introduction
 
 In the architecture course, you designed SignalDesk: its patterns, data model, API, scalability approach, and trade-offs. Since then, the code has been written. Architecture documentation now has a different job: not to describe what was intended, but to give people an **accurate mental model of what exists**, quickly.

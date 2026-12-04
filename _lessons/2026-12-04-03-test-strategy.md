@@ -7,8 +7,6 @@ lesson: 3
 permalink: /courses/ai-quality-engineering/03-test-strategy/
 ---
 
-# Test Strategy: Risk, Levels, and Ownership
-
 ## Introduction
 
 A test suite grows by accident unless someone designs it. The common results are a slow, flaky suite that no one trusts, or a thin one that misses what matters. A **test strategy** is the deliberate answer to: *given our risks, how will we gain enough confidence at an acceptable cost?*

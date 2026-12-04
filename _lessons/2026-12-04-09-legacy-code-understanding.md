@@ -7,8 +7,6 @@ lesson: 9
 permalink: /courses/ai-software-development/09-legacy-code-understanding/
 ---
 
-# Understanding Legacy and Unfamiliar Code With AI
-
 ## Introduction
 
 Most professional software work happens in code someone else wrote: a dependency you must debug, a component inherited from another team, or a system whose authors left years ago. Michael Feathers' well-known working definition of legacy code is simply code without tests, and that is a useful one: you cannot change it confidently because you cannot tell what you broke.

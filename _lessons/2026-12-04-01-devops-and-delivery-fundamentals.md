@@ -7,8 +7,6 @@ lesson: 1
 permalink: /courses/ai-devops-release-management/01-devops-and-delivery-fundamentals/
 ---
 
-# DevOps and Delivery Fundamentals
-
 ## Introduction
 
 The release candidate from the previous courses is tested and documented. Now someone asks: "Can we put it in front of the pilot customers on Thursday?" The honest answer depends on questions most teams cannot answer quickly. How is it built? Where does it run? How do we deploy it? How do we know it worked? How do we undo it?

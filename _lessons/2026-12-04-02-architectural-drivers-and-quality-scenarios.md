@@ -7,8 +7,6 @@ lesson: 2
 permalink: /courses/ai-software-architecture/02-architectural-drivers-and-quality-scenarios/
 ---
 
-# Architectural Drivers and Quality Attribute Scenarios
-
 ## Introduction
 
 Not all requirements influence architecture equally. Hundreds of functional requirements may map onto the same structure, while a single requirement such as "data must stay in the EU" or "99.99% availability" can reshape everything.

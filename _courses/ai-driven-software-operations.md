@@ -70,9 +70,6 @@ By the end, you will have an **Operations and Improvement Plan** for SignalDesk 
 9. A continuous improvement process, backlog, and review cadence.
 10. A consolidated Operations and Improvement Plan with a 90-day roadmap.
 
-## Curriculum
-
-Work through the lessons in order. Each lesson adds a concrete artifact to the plan.
 
 ## Definition of done
 

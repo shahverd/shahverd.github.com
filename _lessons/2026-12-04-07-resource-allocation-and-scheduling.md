@@ -7,8 +7,6 @@ lesson: 7
 permalink: /courses/ai-project-management/07-resource-allocation-and-scheduling/
 ---
 
-# Resource Allocation, Capacity, and Scheduling
-
 ## Introduction
 
 Estimates describe the size of work. They do not tell you when it will finish, because that depends on **who is available, with which skills, and what must happen first**. Two common planning failures come from ignoring these: assuming everyone is 100% available and interchangeable, and ignoring dependencies until work is blocked.

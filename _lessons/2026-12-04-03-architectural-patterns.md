@@ -7,8 +7,6 @@ lesson: 3
 permalink: /courses/ai-software-architecture/03-architectural-patterns/
 ---
 
-# Architectural Styles and Patterns
-
 ## Introduction
 
 An **architectural style** is a recurring way of organizing a system: its elements, their relationships, and constraints on how they interact. Styles provide a vocabulary and known trade-offs, so you do not design from nothing.

@@ -7,8 +7,6 @@ lesson: 10
 permalink: /courses/ai-product-discovery/10-product-vision-positioning-and-strategy/
 ---
 
-# Product Vision, Positioning, and Strategy
-
 ## Introduction
 
 A product vision describes the future the product aims to help create. Strategy explains the choices and trade-offs that make that direction plausible. Positioning helps a specific audience understand why the product matters and how it differs from alternatives.

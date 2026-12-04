@@ -7,8 +7,6 @@ lesson: 9
 permalink: /courses/ai-technical-documentation/09-user-documentation/
 ---
 
-# User Documentation
-
 ## Introduction
 
 An administrator at a small software company has a spreadsheet of customer feedback and a goal: get it into SignalDesk and find out what customers are asking for. They do not know what a fingerprint is, and they should not need to. They want to finish the task and trust the result.

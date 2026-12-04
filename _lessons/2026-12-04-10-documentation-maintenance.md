@@ -7,8 +7,6 @@ lesson: 10
 permalink: /courses/ai-technical-documentation/10-documentation-maintenance/
 ---
 
-# Documentation Maintenance
-
 ## Introduction
 
 On the day of the release, the documentation is as accurate as it will ever be. From then on, every change to the code makes some page a little wrong. Nobody decides to let documentation rot; it happens one unreviewed change at a time.

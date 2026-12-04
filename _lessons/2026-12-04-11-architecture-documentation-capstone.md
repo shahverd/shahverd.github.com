@@ -7,8 +7,6 @@ lesson: 11
 permalink: /courses/ai-software-architecture/11-architecture-documentation-capstone/
 ---
 
-# Capstone: Produce the Architecture Documentation
-
 ## Introduction
 
 You have drivers, scenarios, an architectural style, views, data and API designs, scalability and reliability analysis, trade-offs, and decision records. The capstone assembles them into one coherent package that the team can use to plan, build, test, and operate the system.

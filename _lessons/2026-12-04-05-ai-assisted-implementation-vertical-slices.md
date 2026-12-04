@@ -7,8 +7,6 @@ lesson: 5
 permalink: /courses/ai-software-development/05-ai-assisted-implementation-vertical-slices/
 ---
 
-# AI-Assisted Implementation: The Vertical Slice
-
 ## Introduction
 
 Building all the database code, then all the API code, then all the screens delivers nothing usable until the end, and hides integration problems until it is too late. A **vertical slice** cuts through every layer to deliver one small piece of user-visible behavior.

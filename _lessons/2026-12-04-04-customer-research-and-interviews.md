@@ -7,8 +7,6 @@ lesson: 4
 permalink: /courses/ai-product-discovery/04-customer-research-and-interviews/
 ---
 
-# Customer Research and Problem Interviews
-
 ## Introduction
 
 The fastest way to get misleading feedback is to explain your idea and ask whether someone likes it. People are often polite, speculative, or eager to help. Their compliments are not reliable evidence of future behavior.

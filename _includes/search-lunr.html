@@ -1,21 +1,13 @@
-<script src="{{site.baseurl}}/assets/js/lunr.js"></script>
-
-
-<style>
-    .lunrsearchresult .title {color: #d9230f;}
-    .lunrsearchresult .url {color: silver;}
-    .lunrsearchresult a {display: block; color: #777;}
-    .lunrsearchresult a:hover, .lunrsearchresult a:focus {text-decoration: none;}
-    .lunrsearchresult a:hover .title {text-decoration: underline;}
-</style>
-
-
-<form class="bd-search" onSubmit="return lunr_search(document.getElementById('lunrsearch').value);">
-    <input type="text" class="form-control text-small launch-modal-search" id="lunrsearch" name="q" maxlength="255" value="" placeholder="Type and enter..."/>
-</form>
-
-<div id="lunrsearchresults">
-    <ul></ul>
+<div class="site-search" data-search-root data-index-url="{{ '/search.json' | relative_url }}">
+  <form class="site-search-form" role="search" autocomplete="off">
+    <label class="sr-only" for="site-search-input">Search the website</label>
+    <svg class="site-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+    <input id="site-search-input" class="site-search-input" type="search" name="q" placeholder="Search…" aria-label="Search books, notes and courses" aria-expanded="false" aria-controls="site-search-results">
+    <kbd class="site-search-shortcut" aria-hidden="true">↵</kbd>
+  </form>
+  <div class="site-search-results" id="site-search-results" role="region" aria-label="Search results" hidden>
+    <div class="site-search-results-head"><span data-search-status>Start typing to search</span><button type="button" class="site-search-close" aria-label="Close search">×</button></div>
+    <ul class="site-search-results-list"></ul>
+  </div>
 </div>
-
-<script src="{{site.baseurl}}/assets/js/lunrsearchengine.js"></script>
+<script src="{{ '/assets/js/site-search.js' | relative_url }}" defer></script>

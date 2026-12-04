@@ -7,8 +7,6 @@ lesson: 11
 permalink: /courses/ai-software-development/11-working-software-product-capstone/
 ---
 
-# Capstone: Deliver the Working Software Product
-
 ## Introduction
 
 "Working software" is easy to claim and easy to fake. It runs on one laptop. It passes the tests its author wrote. It does the demo path. The real test is whether someone else can build it, run it, use it, and change it, without your help.

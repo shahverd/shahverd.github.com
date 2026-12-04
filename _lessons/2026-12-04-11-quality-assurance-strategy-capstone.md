@@ -7,8 +7,6 @@ lesson: 11
 permalink: /courses/ai-quality-engineering/11-quality-assurance-strategy-capstone/
 ---
 
-# Capstone: Produce the Quality Assurance Strategy
-
 ## Introduction
 
 You have built the parts: a risk assessment, test designs, suites at several levels, an automated pipeline, coverage and mutation checks, and a defect process. The capstone assembles them into a **Quality Assurance Strategy**: a concise document that tells the team and stakeholders what quality means, how it is pursued, what the evidence says today, and what the release decision rests on.

@@ -7,8 +7,6 @@ lesson: 10
 permalink: /courses/ai-software-architecture/10-architecture-decision-records/
 ---
 
-# Architecture Decision Records (ADRs)
-
 ## Introduction
 
 Months later, someone asks: *Why is the data stored this way? Why did we not use a message broker? Why is tenant isolation implemented like this?* If the answer is "nobody remembers", the team will either repeat the analysis, reverse a good decision without knowing why it was made, or avoid changing something because they are afraid to.

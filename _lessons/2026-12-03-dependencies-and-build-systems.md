@@ -7,8 +7,6 @@ lesson: 12
 permalink: /courses/debian-packaging/12-dependencies-and-build-systems/
 ---
 
-# Dependencies and Build Systems
-
 Dependencies determine what must be available to build a package and what must be installed for users to run it. Incorrect dependency metadata can make a package difficult to build or unusable after installation.
 
 In this lesson, we will distinguish dependency types, review Debian substitution variables, and understand how debhelper coordinates build systems.

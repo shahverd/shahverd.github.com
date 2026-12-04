@@ -7,8 +7,6 @@ lesson: 5
 permalink: /courses/ai-product-discovery/05-research-synthesis-and-jtbd/
 ---
 
-# Research Synthesis, User Needs, and Jobs to Be Done
-
 ## Introduction
 
 Interviews produce stories, not conclusions. One participant's frustration may be an isolated event; a repeated pattern may indicate a broader opportunity. Synthesis is the process of moving carefully from raw evidence to an interpretation that can guide decisions.

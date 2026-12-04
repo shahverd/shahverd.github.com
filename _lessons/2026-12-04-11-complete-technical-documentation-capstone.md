@@ -7,8 +7,6 @@ lesson: 11
 permalink: /courses/ai-technical-documentation/11-complete-technical-documentation-capstone/
 ---
 
-# Capstone: Produce the Complete Technical Documentation
-
 ## Introduction
 
 You have built the parts: a documentation plan, a docs-as-code pipeline, API documentation, code documentation, architecture views, decision records, a README and developer guides, user documentation, and a maintenance system. The capstone assembles them into **Complete Technical Documentation**: a coherent, navigable, tested set that serves each audience and can stay true.

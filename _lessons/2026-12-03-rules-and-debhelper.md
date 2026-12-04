@@ -7,8 +7,6 @@ lesson: 9
 permalink: /courses/debian-packaging/09-rules-and-debhelper/
 ---
 
-# Rules and debhelper
-
 The `debian/rules` file tells Debian packaging tools how to build the package. Modern packages commonly use debhelper, which automates standard tasks such as preparing build directories, installing files, generating metadata, and assembling binary packages.
 
 In this lesson, we will create a minimal rules file and understand how debhelper works.

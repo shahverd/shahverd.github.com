@@ -71,9 +71,6 @@ By the end, you will have a **Software Requirements Specification (SRS)** for Si
 9. A change-control and baseline process.
 10. A reviewed, versioned, approved-ready SRS.
 
-## Curriculum
-
-Work through the lessons in order. Each lesson adds a concrete artifact to the SRS.
 
 ## Definition of done
 

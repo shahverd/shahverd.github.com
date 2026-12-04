@@ -70,9 +70,6 @@ By the end, you will have a **Complete Technical Documentation** set for SignalD
 9. A documentation maintenance plan: ownership, drift detection, review cadence, and metrics.
 10. A documentation readiness assessment for the release candidate.
 
-## Curriculum
-
-Work through the lessons in order. Each lesson adds a concrete artifact to the documentation set.
 
 ## Definition of done
 

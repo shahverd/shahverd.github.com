@@ -7,8 +7,6 @@ lesson: 17
 permalink: /courses/debian-packaging/17-understanding-apt-repositories/
 ---
 
-# Understanding APT Repositories
-
 A `.deb` file can be installed directly, but distributing packages to many users is easier through an APT repository.
 
 An APT repository provides package indexes and metadata that allow clients to discover, download, verify, install, and upgrade packages.

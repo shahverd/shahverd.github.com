@@ -7,8 +7,6 @@ lesson: 4
 permalink: /courses/ai-software-architecture/04-system-design/
 ---
 
-# System Design: Context, Containers, and Components
-
 ## Introduction
 
 With a style chosen, we shape the system: what the parts are, what each is responsible for, and how they work together at runtime. The design must be understandable, because an architecture nobody can explain cannot guide a team.

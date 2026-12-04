@@ -7,8 +7,6 @@ lesson: 7
 permalink: /courses/ai-requirements-engineering/07-acceptance-criteria/
 ---
 
-# Acceptance Criteria and Testable Requirements
-
 ## Introduction
 
 Acceptance criteria define the conditions under which a requirement or story is considered satisfied. They make the shared understanding explicit, and they provide the bridge between requirements, development, and testing.

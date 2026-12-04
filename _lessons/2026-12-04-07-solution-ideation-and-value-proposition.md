@@ -7,8 +7,6 @@ lesson: 7
 permalink: /courses/ai-product-discovery/07-solution-ideation-and-value-proposition/
 ---
 
-# Solution Ideation and Value Proposition
-
 ## Introduction
 
 Once a team understands a problem, it is tempting to jump to the first plausible feature. That creates solution fixation: the team optimizes an answer before exploring the problem space.

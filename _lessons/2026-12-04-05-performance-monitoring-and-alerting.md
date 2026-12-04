@@ -7,8 +7,6 @@ lesson: 5
 permalink: /courses/ai-driven-software-operations/05-performance-monitoring-and-alerting/
 ---
 
-# Performance Monitoring and Alerting
-
 ## Introduction
 
 Two failure modes plague operations. In the first, nothing alerts until customers complain: the team is blind. In the second, alerts fire all day for things that need no action: the team is numb, and the one alert that matters is lost among forty that do not. Both come from monitoring designed around what is easy to measure instead of what people need to know and do.

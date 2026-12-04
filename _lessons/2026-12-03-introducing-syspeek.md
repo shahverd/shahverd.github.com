@@ -7,8 +7,6 @@ lesson: 5
 permalink: /courses/debian-packaging/05-introducing-syspeek/
 ---
 
-# Introducing Syspeek: Our Go Project
-
 So far, we have explored Debian packages, installed our development tools, and prepared an isolated build environment.
 
 Now it is time to build something.

@@ -7,8 +7,6 @@ lesson: 5
 permalink: /courses/ai-requirements-engineering/05-non-functional-requirements/
 ---
 
-# Non-Functional Requirements and Quality Attributes
-
 ## Introduction
 
 A system can do everything on the functional list and still fail: slow, insecure, confusing, or unavailable when it matters. **Non-functional requirements (NFRs)** specify quality attributes and constraints. They strongly shape the architecture, so discovering them late is costly.

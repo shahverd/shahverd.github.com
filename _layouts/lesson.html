@@ -9,29 +9,49 @@ layout: default
     {% assign current_index = forloop.index0 %}
   {% endif %}
 {% endfor %}
+{% assign lesson_position = current_index | plus: 1 %}
 {% assign previous_index = current_index | minus: 1 %}
 {% assign next_index = current_index | plus: 1 %}
 {% assign previous_lesson = course_lessons[previous_index] %}
 {% assign next_lesson = course_lessons[next_index] %}
 
 <div class="lesson-page">
-  <div class="lesson-topline">
-    <a href="{{ course.url | relative_url }}" class="lesson-course-link">← {{ course.title }}</a>
-    <span>LESSON {{ page.lesson }}{% if course_lessons.size %} / {{ course_lessons.size }}{% endif %}</span>
+  <div class="lesson-context-bar">
+    <nav class="lesson-breadcrumbs" aria-label="Breadcrumb">
+      <a href="{{ '/courses/' | relative_url }}">Courses</a>
+      <span aria-hidden="true">/</span>
+      {% if course %}
+        <a href="{{ course.url | relative_url }}">{{ course.title }}</a>
+      {% else %}
+        <span>{{ page.course | replace: '-', ' ' | capitalize }}</span>
+      {% endif %}
+    </nav>
+    <span class="lesson-progress-label">Lesson {{ lesson_position }} of {{ course_lessons.size }}</span>
   </div>
 
   <div class="lesson-grid">
-    <aside class="lesson-sidebar">
+    <aside class="lesson-sidebar" aria-label="Course curriculum">
       <div class="lesson-sidebar-heading">
-        <p class="course-eyebrow">COURSE CONTENTS</p>
-        <h2>{{ course.title }}</h2>
+        <p class="lesson-sidebar-kicker">YOU ARE LEARNING</p>
+        {% if course %}
+          <a class="lesson-sidebar-course-title" href="{{ course.url | relative_url }}">{{ course.title }}</a>
+          <a class="lesson-sidebar-overview" href="{{ course.url | relative_url }}">View course overview <span aria-hidden="true">↗</span></a>
+        {% else %}
+          <strong>{{ page.course | replace: '-', ' ' | capitalize }}</strong>
+        {% endif %}
+        <div class="lesson-sidebar-divider"></div>
+        <div class="lesson-sidebar-list-heading">
+          <span>Course content</span>
+          <span>{{ course_lessons.size }} lessons</span>
+        </div>
       </div>
       <ol class="lesson-sidebar-list">
         {% for item in course_lessons %}
         <li class="{% if item.url == page.url %}is-current{% endif %}">
-          <a href="{{ item.url | relative_url }}">
-            <span class="sidebar-lesson-number">{{ item.lesson | prepend: '0' | slice: -2, 2 }}</span>
-            <span>{{ item.title }}</span>
+          <a href="{{ item.url | relative_url }}" {% if item.url == page.url %}aria-current="page"{% endif %}>
+            <span class="sidebar-lesson-number">{{ item.lesson | prepend: '00' | slice: -2, 2 }}</span>
+            <span class="sidebar-lesson-title">{{ item.title }}</span>
+            {% if item.url == page.url %}<span class="sidebar-current-indicator" aria-hidden="true"></span>{% endif %}
           </a>
         </li>
         {% endfor %}
@@ -40,13 +60,16 @@ layout: default
 
     <article class="lesson-article">
       <header class="lesson-header">
-        <p class="course-eyebrow">{{ course.title }}</p>
+        <div class="lesson-header-meta">
+          <span class="lesson-type-label">LESSON {{ page.lesson }}</span>
+          {% if page.level %}<span>{{ page.level }}</span>{% endif %}
+        </div>
         <h1>{{ page.title }}</h1>
         {% if page.description %}<p class="lesson-description">{{ page.description }}</p>{% endif %}
       </header>
 
       {% if page.image %}
-      <img class="lesson-featured-image" src="{% if page.image contains '://' %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" alt="{{ page.title }}">
+      <img class="lesson-featured-image" src="{% if page.image contains '://' %}{{ page.image }}{% else %}{{ page.image | relative_url }}{% endif %}" alt="{{ page.title }}" loading="lazy">
       {% endif %}
 
       <div class="article-post lesson-content">
@@ -60,7 +83,10 @@ layout: default
           <strong>{{ previous_lesson.title }}</strong>
         </a>
         {% else %}
-        <span></span>
+        <a class="lesson-nav-card previous" href="{{ course.url | relative_url }}">
+          <span>Course introduction</span>
+          <strong>Back to course overview</strong>
+        </a>
         {% endif %}
         {% if next_lesson %}
         <a class="lesson-nav-card next" href="{{ next_lesson.url | relative_url }}">
@@ -69,8 +95,8 @@ layout: default
         </a>
         {% else %}
         <a class="lesson-nav-card next" href="{{ course.url | relative_url }}">
-          <span>Course complete</span>
-          <strong>Back to course overview</strong>
+          <span>You've reached the end</span>
+          <strong>Return to course overview</strong>
         </a>
         {% endif %}
       </nav>

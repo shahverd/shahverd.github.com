@@ -7,8 +7,6 @@ lesson: 8
 permalink: /courses/ai-project-management/08-risk-management/
 ---
 
-# Risk Management
-
 ## Introduction
 
 Every project plan rests on assumptions, and some of them will turn out to be false. **Risk management** is the practice of finding what might go wrong (or unexpectedly right), deciding what to do about it, and watching for early signs.

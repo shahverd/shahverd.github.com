@@ -7,8 +7,6 @@ lesson: 2
 permalink: /courses/debian-packaging/02-deb-package-anatomy/
 ---
 
-# Anatomy of a Debian Package
-
 A Debian package is more than a collection of files compressed into an archive. It is a structured artifact containing software, metadata, and installation-related information.
 
 Understanding this structure is essential when building, inspecting, debugging, or maintaining Debian packages.

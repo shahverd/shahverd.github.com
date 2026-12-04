@@ -7,8 +7,6 @@ lesson: 10
 permalink: /courses/ai-quality-engineering/10-defect-analysis/
 ---
 
-# Defect Analysis and Continuous Quality Improvement
-
 ## Introduction
 
 Defects are information. Each one says something about the code, the process that allowed it, and the tests that missed it. Teams that only fix defects repeat them. Teams that analyze them improve.

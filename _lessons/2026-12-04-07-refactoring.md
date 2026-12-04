@@ -7,8 +7,6 @@ lesson: 7
 permalink: /courses/ai-software-development/07-refactoring/
 ---
 
-# Refactoring With AI
-
 ## Introduction
 
 AI-assisted development produces code quickly, and quick code accumulates problems quickly: duplicated logic generated in separate sessions, inconsistent patterns, abstractions nobody asked for, and functions that grow with every prompt.

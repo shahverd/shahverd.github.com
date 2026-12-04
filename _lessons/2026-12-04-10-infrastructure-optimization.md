@@ -7,8 +7,6 @@ lesson: 10
 permalink: /courses/ai-devops-release-management/10-infrastructure-optimization/
 ---
 
-# Infrastructure Optimization
-
 ## Introduction
 
 A working pipeline and a stable deployment are the goal. Once you have them, two questions follow: **what does this cost, and can it be faster or leaner without becoming fragile?**

@@ -7,8 +7,6 @@ lesson: 1
 permalink: /courses/ai-project-management/01-project-management-fundamentals-and-charter/
 ---
 
-# Project Management Fundamentals and the Project Charter
-
 ## Introduction
 
 You now have a specification and an architecture. What you do not yet have is an agreement about **how, when, by whom, and at what cost** they will become working software. Without that agreement, a team can be busy for months and still miss what the sponsor expected.

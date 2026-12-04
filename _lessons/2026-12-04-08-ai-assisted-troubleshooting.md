@@ -7,8 +7,6 @@ lesson: 8
 permalink: /courses/ai-driven-software-operations/08-ai-assisted-troubleshooting/
 ---
 
-# AI-Assisted Troubleshooting
-
 ## Introduction
 
 During an incident, an engineer pastes an error into an AI assistant and receives a clear, confident explanation and a command to fix it. Sometimes the answer is exactly right and saves an hour. Sometimes it is a coherent story about the wrong cause, and the suggested command deletes the evidence or makes the outage worse. The difference lies not in the AI but in the discipline of the person using it.

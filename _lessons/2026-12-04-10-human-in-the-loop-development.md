@@ -7,8 +7,6 @@ lesson: 10
 permalink: /courses/ai-software-development/10-human-in-the-loop-development/
 ---
 
-# Human-in-the-Loop Development
-
 ## Introduction
 
 Every lesson so far has had a person checking the assistant's work. As tools gain the ability to edit many files, run commands, and work independently for long periods, that checking has to be designed deliberately. Otherwise it quietly disappears: approvals become reflexive clicks, and reviews become glances.

@@ -7,8 +7,6 @@ lesson: 4
 permalink: /courses/ai-project-management/04-agile-and-scrum/
 ---
 
-# Agile and Scrum: Choosing and Tailoring a Delivery Approach
-
 ## Introduction
 
 Software requirements and understanding change as the work progresses. A delivery approach that assumes everything is known upfront will be repeatedly surprised. **Agile** approaches accept this and organize work in short cycles that deliver working software and produce feedback.

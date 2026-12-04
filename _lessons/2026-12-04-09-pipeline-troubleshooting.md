@@ -7,8 +7,6 @@ lesson: 9
 permalink: /courses/ai-devops-release-management/09-pipeline-troubleshooting/
 ---
 
-# Pipeline Troubleshooting
-
 ## Introduction
 
 A red pipeline is a stalled team. Every minute it is broken, people wait, merge on top of a broken main, or rerun until green and hope. The skill that separates calm teams from stressed ones is **diagnosing failures methodically**: knowing where to look, how to narrow the cause, and how to stop the same failure from returning.

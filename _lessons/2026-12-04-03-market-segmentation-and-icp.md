@@ -7,8 +7,6 @@ lesson: 3
 permalink: /courses/ai-product-discovery/03-market-segmentation-and-icp/
 ---
 
-# Market Segmentation and Ideal Customer Profile
-
 ## Introduction
 
 "Small B2B software companies" is not a useful target market by itself. A two-person bootstrapped SaaS and a 150-person enterprise software vendor can have very different workflows, budgets, purchasing processes, and constraints.

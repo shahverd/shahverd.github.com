@@ -7,8 +7,6 @@ lesson: 1
 permalink: /courses/ai-requirements-engineering/01-requirements-engineering-fundamentals/
 ---
 
-# Requirements Engineering Fundamentals: From Discovery to Specification
-
 ## Introduction
 
 In the Product Discovery course, you decided what is worth building and for whom. Requirements engineering answers the next question: **what, precisely, must the system do and how well must it do it?**

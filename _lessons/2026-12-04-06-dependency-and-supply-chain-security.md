@@ -7,8 +7,6 @@ lesson: 6
 permalink: /courses/ai-powered-software-security/06-dependency-and-supply-chain-security/
 ---
 
-# Dependency and Supply Chain Security
-
 ## Introduction
 
 A typical application contains far more code from other people than from its own team: libraries, frameworks, base images, build tools, and the libraries those libraries use. Each is a decision to trust someone else's code and someone else's practices. When a widely used library has a serious flaw, or when a malicious package is published under a convincing name, every project that depends on it is affected, often without anyone on the team having chosen that package directly.

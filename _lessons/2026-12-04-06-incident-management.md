@@ -7,8 +7,6 @@ lesson: 6
 permalink: /courses/ai-driven-software-operations/06-incident-management/
 ---
 
-# Incident Management
-
 ## Introduction
 
 It is 02:10. An alert pages the on-call engineer: the import SLO is burning at fifty times the sustainable rate. Imports from every customer are failing. Within minutes, three more people join the chat. Each starts investigating something different. Nobody is talking to customers. Someone restarts the worker, which clears the evidence. An hour passes before anyone writes down what has been tried.

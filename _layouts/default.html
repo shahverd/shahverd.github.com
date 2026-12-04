@@ -39,80 +39,44 @@
 	</noscript>
 
 
-<!-- Begin Menu Navigation
-================================================== -->
-<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top mediumnavigation nav-down">
-
-    <div class="container pr-0">
-
-    <!-- Begin Logo -->
-    <a class="navbar-brand" href="{{ site.baseurl }}/">
-    <img src="{{ site.baseurl }}/{{ site.logo }}" alt="{{ site.name }}">
-    </a>
-    <!-- End Logo -->
-
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMediumish" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-    <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse" id="navbarMediumish">
-
-        <!-- Begin Menu -->
-
-            <ul class="navbar-nav ml-auto">
-
-                {% if page.url == "/" %}
-                <li class="nav-item active">
-                {% else %}
-                <li class="nav-item">
-                {% endif %}
-                <a class="nav-link" href="{{ site.baseurl }}/">Home</a>
-                </li>
-
-                <li class="nav-item">
-                <a target="_blank" class="nav-link" href="/books/"><i class="fa fa-book"></i> Books</a>
-                </li>
-                
-                
-                <li class="nav-item">
-                <a target="_blank" class="nav-link" href="/notes/"><i class="fa fa-note"></i> Notes</a>
-                </li>            
-
-
-                <li class="nav-item">
-                <a class="nav-link" href="{{ site.baseurl }}/courses/">Courses</a>
-                </li>
-
-                <li class="nav-item">
-                <a class="nav-link" href="{{ site.baseurl }}/about">About</a>
-                </li>
-                
-  
-                {% include search-lunr.html %}
-
-            </ul>
-
-        <!-- End Menu -->
-
+<!-- Site navigation -->
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg site-nav" aria-label="Main navigation">
+    <div class="container site-nav-inner">
+      <a class="navbar-brand site-brand" href="{{ site.baseurl }}/" aria-label="{{ site.name }} home">
+        <img src="{{ site.baseurl }}/{{ site.logo }}" alt="" />
+        <span class="site-brand-copy"><strong>Mostafa Shahverdy</strong><small>Notes on technology, ideas & building</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMediumish" aria-controls="navbarMediumish" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMediumish">
+        <ul class="navbar-nav ml-auto site-nav-links">
+          <li class="nav-item{% if page.url == '/' %} active{% endif %}"><a class="nav-link" href="{{ '/' | relative_url }}">Home</a></li>
+          <li class="nav-item{% if page.url contains '/books' %} active{% endif %}"><a class="nav-link" href="{{ '/books/' | relative_url }}">Books</a></li>
+          <li class="nav-item{% if page.url contains '/notes' %} active{% endif %}"><a class="nav-link" href="{{ '/notes/' | relative_url }}">Notes</a></li>
+          <li class="nav-item{% if page.url contains '/courses' %} active{% endif %}"><a class="nav-link" href="{{ '/courses/' | relative_url }}">Courses</a></li>
+          <li class="nav-item{% if page.url contains '/about' %} active{% endif %}"><a class="nav-link" href="{{ '/about/' | relative_url }}">About</a></li>
+        </ul>
+        {% include search-lunr.html %}
+      </div>
     </div>
+  </nav>
+</header>
+<!-- End site navigation -->
 
-    </div>
-</nav>
-<!-- End Navigation
-================================================== -->
+<div class="site-content{% if page.url == '/' %} home-site-content{% endif %}{% if page.layout == 'lesson' %} lesson-site-content{% endif %}{% if page.layout == 'course' %} course-site-content{% endif %}{% if page.layout == 'about' %} about-site-content{% endif %}">
 
-<div class="site-content">
-
-<div class="container">
+<div class="container{% if page.layout == 'lesson' %} lesson-container{% endif %}{% if page.layout == 'course' %} course-container{% endif %}">
 
 <!-- Site Title
 ================================================== -->
-<div class="mainheading">
-    <h1 class="sitetitle"><a href={{site.url}} style="color:black">{{ site.name }}</a></h1>
-    <p class="lead">
-        {{ site.description }}
-    </p>
+{% unless page.url == '/' or page.layout == 'lesson' or page.layout == 'course' or page.layout == 'about' or page.layout == 'post' or page.layout == 'tags' or page.layout == 'categories' or page.layout == 'resume' %}
+<div class="mainheading site-page-heading">
+    {% if page.title %}<h1 class="sitetitle">{{ page.title }}</h1>{% endif %}
+    {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
 </div>
+{% endunless %}
 
 <!-- Content
 ================================================== -->
@@ -138,47 +102,26 @@
     
 </div>
 
-<!-- Categories Jumbotron
-================================================== -->
-<div class="jumbotron fortags">
-	<div class="d-md-flex h-100">
-		<div class="col-md-4 transpdark align-self-center text-center h-100">
-            <div class="d-md-flex align-items-center justify-content-center h-100">
-                <h2 class="d-md-block align-self-center py-1 font-weight-light">Explore <span class="d-none d-md-inline">→</span></h2>
-            </div>
-		</div>
-		<div class="col-md-8 p-5 align-self-center text-center">
-            {% assign categories_list = site.categories %}
-            {% if categories_list.first[0] == null %}
-                {% for category in categories_list %}
-                    <a class="mt-1 mb-1" href="{{site.baseurl}}/categories#{{ category | url_escape | strip | replace: ' ', '-' }}">{{ category | camelcase }} ({{ site.tags[category].size }})</a>
-                {% endfor %}
-            {% else %}
-                {% for category in categories_list %}
-                    <a class="mt-1 mb-1" href="{{site.baseurl}}/categories#{{ category[0] | url_escape | strip | replace: ' ', '-' }}">{{ category[0] | camelcase }} ({{ category[1].size }})</a>
-                {% endfor %}
-            {% endif %}
-            {% assign categories_list = nil %}
-		</div>
-	</div>
-</div>
-
-<!-- Begin Footer
-================================================== -->
-<footer class="footer">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-6 col-sm-6 text-center text-lg-left">
-                Copyright © {{ site.time | date: "%Y" }} {{ site.name }} 
-            </div>
-            <div class="col-md-6 col-sm-6 text-center text-lg-right">    
-                
-            </div>
-        </div>
+<!-- Site footer -->
+<footer class="site-footer">
+  <div class="container site-footer-inner">
+    <div class="site-footer-brand">
+      <a href="{{ '/' | relative_url }}">Mostafa Shahverdy</a>
+      <p>Exploring ideas, learning continuously, and building useful things.</p>
     </div>
+    <nav class="site-footer-nav" aria-label="Footer navigation">
+      <a href="{{ '/books/' | relative_url }}">Books</a>
+      <a href="{{ '/notes/' | relative_url }}">Notes</a>
+      <a href="{{ '/courses/' | relative_url }}">Courses</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+    </nav>
+    <div class="site-footer-bottom">
+      <span>© {{ site.time | date: "%Y" }} Mostafa Shahverdy</span>
+      <span>Made with curiosity.</span>
+    </div>
+  </div>
 </footer>
-<!-- End Footer
-================================================== -->
+<!-- End site footer -->
 
 </div> <!-- /.site-content -->
 

@@ -7,8 +7,6 @@ lesson: 2
 permalink: /courses/ai-driven-software-operations/02-sre-fundamentals/
 ---
 
-# SRE Fundamentals
-
 ## Introduction
 
 "Is the system up?" is the wrong question. A system can answer health checks while every import fails. It can be technically available and so slow that users give up. It can be fine for 99 percent of users and broken for the one customer that matters most. What matters is whether users can do what they came to do, quickly and correctly.

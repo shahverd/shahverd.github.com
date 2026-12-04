@@ -7,8 +7,6 @@ lesson: 4
 permalink: /courses/ai-requirements-engineering/04-functional-requirements/
 ---
 
-# Writing Functional Requirements
-
 ## Introduction
 
 Functional requirements describe what the system does: its behaviors, functions, and responses to inputs. They are the backbone of the SRS, and the place where vague wording does the most damage.

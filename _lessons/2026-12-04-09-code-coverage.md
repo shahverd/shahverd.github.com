@@ -7,8 +7,6 @@ lesson: 9
 permalink: /courses/ai-quality-engineering/09-code-coverage/
 ---
 
-# Code Coverage and Mutation Testing
-
 ## Introduction
 
 "We have 90% coverage" sounds reassuring. It means that 90% of the code was **executed** during tests. It does not mean 90% of the behavior was **verified**. A test with no assertions can achieve full coverage of a function and detect nothing.

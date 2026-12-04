@@ -7,8 +7,6 @@ lesson: 10
 permalink: /courses/ai-driven-software-operations/10-operations-and-improvement-plan-capstone/
 ---
 
-# Capstone: Produce the Operations and Improvement Plan
-
 ## Introduction
 
 You have built the parts: an ownership model and readiness review, service level objectives and an error budget policy, an observability design, logging, metrics, and tracing standards, performance baselines and alerts, an incident management process with runbooks, a blameless postmortem practice, guardrails for AI-assisted troubleshooting, and a continuous improvement process. The capstone assembles them into an **Operations and Improvement Plan:** a documented, rehearsed way of running SignalDesk that shows how the team knows the service is healthy, what it does when it is not, and how it will get better.

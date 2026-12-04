@@ -69,9 +69,6 @@ By the end, you will have a **Project Management Plan** for SignalDesk (or your 
 9. Stakeholder analysis and communication plan.
 10. Change and escalation procedures.
 
-## Curriculum
-
-Work through the lessons in order. Each lesson adds a concrete artifact to the plan.
 
 ## Definition of done
 

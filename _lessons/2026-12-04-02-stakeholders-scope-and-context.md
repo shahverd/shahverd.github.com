@@ -7,8 +7,6 @@ lesson: 2
 permalink: /courses/ai-requirements-engineering/02-stakeholders-scope-and-context/
 ---
 
-# Stakeholders, Scope, and System Context
-
 ## Introduction
 
 A requirement without a source is an opinion. Before eliciting requirements, you need to know **who** has needs and **what** the system is responsible for. Missing a stakeholder group is one of the most expensive mistakes in requirements work, because their needs surface late, usually as rework.

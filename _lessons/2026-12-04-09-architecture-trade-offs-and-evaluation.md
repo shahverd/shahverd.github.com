@@ -7,8 +7,6 @@ lesson: 9
 permalink: /courses/ai-software-architecture/09-architecture-trade-offs-and-evaluation/
 ---
 
-# Architecture Trade-offs, Risks, and Evaluation
-
 ## Introduction
 
 "Architecture is the art of trade-offs." Every decision gives something and takes something. A decision presented without its costs is advocacy, not architecture.

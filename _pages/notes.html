@@ -4,18 +4,48 @@ title: Notes
 permalink: /notes/
 ---
 
-<section class="recent-posts">
+{% assign visible_notes = site.posts | where_exp: "post", "post.hidden != true" %}
+{% assign lead_note = visible_notes.first %}
 
-  <div class="section-title">
-    <h2><span>Notes</span></h2>
+<section class="notes-page">
+  <header class="notes-hero">
+    <div class="notes-hero-copy">
+      <p class="notes-kicker">IDEAS · EXPLANATIONS · FIELD NOTES</p>
+      <h1>Notes on technology<br class="notes-title-break"> and everything around it.</h1>
+      <p class="notes-intro">Shorter thoughts, practical guides, and things worth understanding — collected in one place.</p>
+    </div>
+    <div class="notes-hero-mark" aria-label="Number of published notes"><span>NOTES</span><strong>{{ visible_notes.size }}</strong></div>
+  </header>
+
+  {% if lead_note %}
+  <article class="notes-featured">
+    <div class="notes-featured-label">LATEST NOTE</div>
+    <div class="notes-featured-content">
+      <div class="notes-meta">{{ lead_note.date | date: "%b %-d, %Y" }}{% if lead_note.categories.first %}<span>·</span>{{ lead_note.categories.first }}{% endif %}</div>
+      <h2><a href="{{ lead_note.url | relative_url }}">{{ lead_note.title }}</a></h2>
+      {% if lead_note.description %}<p>{{ lead_note.description }}</p>{% else %}<p>{{ lead_note.excerpt | strip_html | normalize_whitespace | truncate: 190 }}</p>{% endif %}
+      <a class="notes-read-link" href="{{ lead_note.url | relative_url }}">Read note <span aria-hidden="true">→</span></a>
+    </div>
+    {% if lead_note.image %}<a class="notes-featured-image" href="{{ lead_note.url | relative_url }}"><img src="{{ lead_note.image | relative_url }}" alt="{{ lead_note.title }}" loading="lazy"></a>{% endif %}
+  </article>
+  {% endif %}
+
+  <div class="notes-list-heading">
+    <div><p class="notes-kicker">THE NOTEBOOK</p><h2>More to explore</h2></div>
+    <span>{{ visible_notes.size }} notes</span>
   </div>
 
-  <div class="row listrecent">
-
-    {% for post in site.posts %}
-      {% include postbox.html %}
+  <div class="notes-list">
+    {% for post in visible_notes offset:1 %}
+      <article class="note-row">
+        <div class="note-row-date"><strong>{{ post.date | date: "%d" }}</strong><span>{{ post.date | date: "%b %Y" }}</span></div>
+        <div class="note-row-main">
+          {% if post.categories.first %}<span class="note-category">{{ post.categories.first }}</span>{% endif %}
+          <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          {% if post.description %}<p>{{ post.description }}</p>{% else %}<p>{{ post.excerpt | strip_html | normalize_whitespace | truncate: 170 }}</p>{% endif %}
+        </div>
+        <a class="note-row-arrow" href="{{ post.url | relative_url }}" aria-label="Read {{ post.title }}">↗</a>
+      </article>
     {% endfor %}
-
   </div>
-
 </section>

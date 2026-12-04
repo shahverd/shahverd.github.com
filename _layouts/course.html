@@ -1,47 +1,83 @@
 ---
 layout: default
 ---
-<div class="course-page">
-  <header class="course-hero {% unless page.image %}course-hero-no-image{% endunless %}">
-    {% if page.image %}
-    <img class="course-hero-image" src="{{ site.baseurl }}/{{ page.image }}" alt="{{ page.title }}">
-    {% endif %}
+{% assign course_lessons = site.lessons | where: "course", page.course_id | sort: "lesson" %}
+{% assign first_lesson = course_lessons | first %}
+<div class="course-detail">
+  <nav class="course-breadcrumbs" aria-label="Breadcrumb">
+    <a href="{{ '/courses/' | relative_url }}">Courses</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{ page.title }}</span>
+  </nav>
+
+  <header class="course-hero">
     <div class="course-hero-copy">
-      <p class="course-eyebrow">LEARNING PATH</p>
+      <p class="course-eyebrow">COURSE OVERVIEW</p>
       <h1>{{ page.title }}</h1>
       {% if page.description %}<p class="course-description">{{ page.description }}</p>{% endif %}
-      <div class="course-meta">
+      <div class="course-meta" aria-label="Course details">
         {% if page.level %}<span>{{ page.level }}</span>{% endif %}
-        {% assign course_lessons = site.lessons | where: "course", page.course_id | sort: "lesson" %}
         <span>{{ course_lessons.size }} lessons</span>
         {% if page.status %}<span>{{ page.status }}</span>{% endif %}
       </div>
+      {% if first_lesson %}
+      <a class="course-primary-action" href="{{ first_lesson.url | relative_url }}">Start learning <span aria-hidden="true">→</span></a>
+      {% endif %}
+    </div>
+    <div class="course-hero-media">
+      {% if page.image %}
+        <img class="course-hero-image" src="{{ page.image | relative_url }}" alt="Cover image for {{ page.title }}" fetchpriority="high">
+      {% else %}
+        <div class="course-hero-placeholder" aria-hidden="true"><span>LEARN</span></div>
+      {% endif %}
     </div>
   </header>
 
-  <div class="course-intro article-post">
-    {{ content }}
+  <div class="course-overview-grid">
+    <article class="course-intro article-post">
+      {{ content }}
+    </article>
+    <aside class="course-facts" aria-label="Course information">
+      <p class="course-facts-kicker">AT A GLANCE</p>
+      <h2>Course details</h2>
+      <dl>
+        <div><dt>Level</dt><dd>{{ page.level | default: "All levels" }}</dd></div>
+        <div><dt>Lessons</dt><dd>{{ course_lessons.size }}</dd></div>
+        <div><dt>Status</dt><dd>{{ page.status | default: "Available" }}</dd></div>
+      </dl>
+      {% if first_lesson %}
+      <a class="course-facts-link" href="{{ first_lesson.url | relative_url }}">Begin with lesson 1 <span aria-hidden="true">↗</span></a>
+      {% endif %}
+      <a class="course-facts-back" href="{{ '/courses/' | relative_url }}">← Browse all courses</a>
+    </aside>
   </div>
 
-  <section class="course-curriculum">
+  <section class="course-curriculum" aria-labelledby="course-curriculum-title">
     <div class="course-section-heading">
       <div>
-        <p class="course-eyebrow">CURRICULUM</p>
-        <h2>Course lessons</h2>
+        <p class="course-eyebrow">THE LEARNING PATH</p>
+        <h2 id="course-curriculum-title">Lessons in this course</h2>
+        <p class="course-curriculum-intro">Follow the lessons in sequence. Each one builds on the concepts and practical work from the previous lesson.</p>
       </div>
       <span class="course-count">{{ course_lessons.size }} lessons</span>
     </div>
+    {% if course_lessons.size > 0 %}
     <ol class="course-lesson-list">
       {% for lesson in course_lessons %}
       <li>
         <a href="{{ lesson.url | relative_url }}" class="course-lesson-link">
-          <span class="course-lesson-number">{{ lesson.lesson | prepend: '0' | slice: -2, 2 }}</span>
-          <span class="course-lesson-title">{{ lesson.title }}</span>
+          <span class="course-lesson-number">{{ lesson.lesson | prepend: '00' | slice: -2, 2 }}</span>
+          <span class="course-lesson-copy">
+            <span class="course-lesson-title">{{ lesson.title }}</span>
+            {% if lesson.description %}<span class="course-lesson-description">{{ lesson.description }}</span>{% endif %}
+          </span>
           <span class="course-lesson-arrow" aria-hidden="true">→</span>
         </a>
-        {% if lesson.description %}<p>{{ lesson.description }}</p>{% endif %}
       </li>
       {% endfor %}
     </ol>
+    {% else %}
+      <p class="course-empty-state">Lessons for this course are coming soon.</p>
+    {% endif %}
   </section>
 </div>

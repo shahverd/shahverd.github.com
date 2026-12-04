@@ -7,8 +7,6 @@ lesson: 10
 permalink: /courses/ai-powered-software-security/10-security-assessment-capstone/
 ---
 
-# Capstone: Produce the Security Assessment
-
 ## Introduction
 
 You have built the parts: security goals and scope, a threat model, a secure architecture, a vulnerability analysis method, static and dynamic analysis, dependency and supply chain controls, security reviews, security tests, and a remediation and reporting process. The capstone assembles them into a **Security Assessment**: a documented, evidence-based statement of what was examined, what was found, what was done about it, what remains, and whether the release candidate is acceptable to release.

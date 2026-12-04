@@ -7,8 +7,6 @@ lesson: 11
 permalink: /courses/debian-packaging/11-packaging-go-applications/
 ---
 
-# Packaging Go Applications
-
 Go applications are often distributed as compiled binaries, but Debian packaging should start from source code and use declared build dependencies.
 
 In this lesson, we will examine the details that matter when packaging Go software and refine our Syspeek build.

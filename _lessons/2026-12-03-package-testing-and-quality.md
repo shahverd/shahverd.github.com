@@ -7,8 +7,6 @@ lesson: 15
 permalink: /courses/debian-packaging/15-package-testing-and-quality/
 ---
 
-# Package Testing and Quality
-
 A successful package build proves that the build process completed. It does not prove that the application behaves correctly, installs cleanly, or follows Debian packaging conventions.
 
 In this lesson, we will add basic tests, inspect package quality with Lintian, and introduce autopkgtest.

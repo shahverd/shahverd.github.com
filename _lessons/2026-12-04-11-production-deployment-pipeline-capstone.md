@@ -7,8 +7,6 @@ lesson: 11
 permalink: /courses/ai-devops-release-management/11-production-deployment-pipeline-capstone/
 ---
 
-# Capstone: Produce the Production Deployment Pipeline
-
 ## Introduction
 
 You have built the parts: delivery goals and metrics, a CI/CD pipeline, container images, infrastructure as code, environment and secrets management, deployment strategies, a release plan, a versioning scheme, troubleshooting practices, and an optimization review. The capstone assembles them into a **Production Deployment Pipeline**: a documented, tested path that takes a commit to production, shows how it is verified and reversed, and states what the team still does not know.

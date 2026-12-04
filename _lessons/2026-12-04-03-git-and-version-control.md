@@ -7,8 +7,6 @@ lesson: 3
 permalink: /courses/ai-software-development/03-git-and-version-control/
 ---
 
-# Git and Version Control for AI-Assisted Work
-
 ## Introduction
 
 An assistant can change twenty files in a minute. Without discipline, you end up with a large, tangled working directory and no clean way to separate what is good from what is not.

@@ -7,8 +7,6 @@ lesson: 1
 permalink: /courses/ai-quality-engineering/01-quality-engineering-and-testing-fundamentals/
 ---
 
-# Quality Engineering and Software Testing Fundamentals
-
 ## Introduction
 
 The release candidate from the previous course passes its tests. Is it good enough to put in front of pilot customers? The answer depends on what the tests cover, what they would catch, and what could go wrong that nobody thought to test.

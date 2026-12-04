@@ -7,8 +7,6 @@ lesson: 8
 permalink: /courses/ai-software-architecture/08-reliability-and-resilience/
 ---
 
-# Reliability, Availability, and Resilience
-
 ## Introduction
 
 Everything fails eventually: disks, networks, dependencies, deployments, people. Reliability engineering accepts this and designs so that failures are expected, contained, detected, and recoverable.

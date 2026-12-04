@@ -7,8 +7,6 @@ lesson: 6
 permalink: /courses/ai-devops-release-management/06-deployment-strategies/
 ---
 
-# Deployment Strategies
-
 ## Introduction
 
 A deployment is the riskiest routine thing a team does. Every deployment replaces something that works with something that should work better. The question is not whether a deployment will ever go wrong but **how much damage it can do, how quickly you will notice, and how fast you can undo it.**

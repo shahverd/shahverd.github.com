@@ -7,8 +7,6 @@ lesson: 2
 permalink: /courses/ai-quality-engineering/02-test-design-techniques/
 ---
 
-# Test Design Techniques
-
 ## Introduction
 
 If exhaustive testing is impossible, the question is which tests to write. Experienced testers do not pick inputs at random or only try "typical" cases. They use techniques that systematically cover the ways software tends to fail.

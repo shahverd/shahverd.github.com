@@ -7,8 +7,6 @@ lesson: 2
 permalink: /courses/ai-technical-documentation/02-writing-documentation-with-ai/
 ---
 
-# Writing Documentation With AI
-
 ## Introduction
 
 Ask a model to "write API documentation for SignalDesk" and you will get something that looks excellent: tidy headings, sensible endpoint names, helpful examples. Some of it will be true. The rest will be a confident description of the API the model would have designed.

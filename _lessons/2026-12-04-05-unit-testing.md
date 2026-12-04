@@ -7,8 +7,6 @@ lesson: 5
 permalink: /courses/ai-quality-engineering/05-unit-testing/
 ---
 
-# Unit Testing
-
 ## Introduction
 
 Unit tests form the base of the pyramid because they are fast, precise, and cheap. A good unit suite runs in seconds, pinpoints the failing behavior, and lets developers change code with confidence. A bad one is slow to write, brittle, and fails whenever anyone refactors.

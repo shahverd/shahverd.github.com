@@ -7,8 +7,6 @@ lesson: 6
 permalink: /courses/ai-software-development/06-data-apis-and-background-jobs/
 ---
 
-# AI-Assisted Implementation: Data, APIs, and Background Jobs
-
 ## Introduction
 
 Business logic is the part of a system that people notice. Data, APIs, and background processing are the parts that fail in production. They are also where AI-generated code is most likely to look right and be subtly wrong: a missing index, a forgotten tenant filter, a job that runs twice and charges twice.

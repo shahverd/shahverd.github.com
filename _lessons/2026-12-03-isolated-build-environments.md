@@ -7,8 +7,6 @@ lesson: 4
 permalink: /courses/debian-packaging/04-isolated-build-environments/
 ---
 
-# Isolated Build Environments
-
 A package that builds successfully on your computer may fail to build on another machine.
 
 Why?

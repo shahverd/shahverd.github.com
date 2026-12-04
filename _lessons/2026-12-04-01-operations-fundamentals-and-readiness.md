@@ -7,8 +7,6 @@ lesson: 1
 permalink: /courses/ai-driven-software-operations/01-operations-fundamentals-and-readiness/
 ---
 
-# Operations Fundamentals and Readiness
-
 ## Introduction
 
 The release candidate has a tested pipeline and a security assessment. The pilot customers start on Monday. At 2 a.m. on Tuesday, imports stop completing. Who finds out first: the team or a customer? Who is awake? Where do they look? What do they do first? On how many of these questions is the honest answer "we would work it out"?

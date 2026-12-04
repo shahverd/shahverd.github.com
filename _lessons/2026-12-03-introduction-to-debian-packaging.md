@@ -7,8 +7,6 @@ lesson: 1
 permalink: /courses/debian-packaging/01-introduction/
 ---
 
-# Introduction to Debian Packaging
-
 **Course:** Debian Packaging: From Source to Repository  
 **Lesson:** 01 of 20  
 **Level:** Beginner to Intermediate  

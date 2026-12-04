@@ -7,8 +7,6 @@ lesson: 2
 permalink: /courses/ai-product-discovery/02-problem-framing-and-opportunity/
 ---
 
-# Problem Framing and Opportunity Mapping
-
 ## Introduction
 
 "Customer feedback is fragmented" sounds like a problem, but it is still too broad to guide product decisions. Which customers? What does fragmented mean in their daily work? What consequence follows? How do they cope today?

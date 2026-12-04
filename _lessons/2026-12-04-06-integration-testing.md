@@ -7,8 +7,6 @@ lesson: 6
 permalink: /courses/ai-quality-engineering/06-integration-testing/
 ---
 
-# Integration and Contract Testing
-
 ## Introduction
 
 Most production failures are not inside a single function. They happen at the seams: a query that violates a constraint, a serialization mismatch, a transaction that does not roll back, a migration that does not match the model, an API whose behavior differs from its documentation.

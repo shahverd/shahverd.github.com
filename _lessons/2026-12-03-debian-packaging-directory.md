@@ -7,8 +7,6 @@ lesson: 6
 permalink: /courses/debian-packaging/06-debian-packaging-directory/
 ---
 
-# The Debian Packaging Directory
-
 Our Syspeek application now works, but Debian does not yet know how to build or install it as a package. Debian packaging instructions live in a directory named `debian/` at the root of the source tree.
 
 In this lesson, we will create that directory, understand its most important files, and prepare the skeleton for our first package.

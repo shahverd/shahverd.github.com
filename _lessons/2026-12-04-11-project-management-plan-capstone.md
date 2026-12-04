@@ -7,8 +7,6 @@ lesson: 11
 permalink: /courses/ai-project-management/11-project-management-plan-capstone/
 ---
 
-# Capstone: Produce the Project Management Plan
-
 ## Introduction
 
 You now have a charter, a roadmap, a work breakdown structure, a delivery approach, a backlog and first sprint plan, estimates and forecasts, a resource and schedule analysis, a risk register, a tracking approach, and a communication plan.

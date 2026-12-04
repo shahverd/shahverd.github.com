@@ -7,8 +7,6 @@ lesson: 4
 permalink: /courses/ai-software-development/04-project-skeleton-and-working-agreements/
 ---
 
-# The Walking Skeleton: Project Setup and Working Agreements
-
 ## Introduction
 
 The first code in a project sets the pattern that all later code, human or generated, will follow. If the first commit has no tests, no boundaries, and no way to run it, assistants will faithfully reproduce that.

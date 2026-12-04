@@ -7,8 +7,6 @@ lesson: 9
 permalink: /courses/ai-project-management/09-progress-tracking-and-metrics/
 ---
 
-# Progress Tracking and Metrics
-
 ## Introduction
 
 The only reliable measure of progress in software is **working software that meets its acceptance criteria**. Percent complete, hours spent, and tickets closed are weak proxies. Yet projects need visibility: sponsors want to know whether the plan is on track, and teams need to notice drift early.

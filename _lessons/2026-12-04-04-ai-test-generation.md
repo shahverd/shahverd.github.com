@@ -7,8 +7,6 @@ lesson: 4
 permalink: /courses/ai-quality-engineering/04-ai-test-generation/
 ---
 
-# AI Test Generation
-
 ## Introduction
 
 Ask an assistant to "write tests for this file" and you will get a lot of tests, quickly. Most will pass. Many will be nearly worthless.

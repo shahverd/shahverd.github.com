@@ -3,55 +3,72 @@ layout: default
 title: Home
 ---
 
-<!-- Main Section: Books -->
-<section class="featured-posts">
+<div class="home-page">
+  <section class="home-intro">
+    <p class="home-kicker">A PERSONAL KNOWLEDGE SPACE</p>
+    <h1>Ideas worth exploring.<br><span>Skills worth building.</span></h1>
+    <p>Books, notes, and practical courses on software, technology, and the ideas shaping our world.</p>
+    <nav class="home-shortcuts" aria-label="Explore the site">
+      <a href="{{ '/books/' | relative_url }}">Browse books <span>↗</span></a>
+      <a href="{{ '/notes/' | relative_url }}">Read notes <span>↗</span></a>
+      <a href="{{ '/courses/' | relative_url }}">Explore courses <span>↗</span></a>
+    </nav>
+  </section>
 
-  <div class="section-title">
-    <h2>
-      <span>Latest Books</span>
-      <small>
-        <a href="/books/">(View All Books)</a>
-      </small>
-    </h2>
-  </div>
+  {% assign books_sorted = site.books | sort: 'date' | reverse %}
+  <section class="home-section home-books-section">
+    <div class="home-section-heading">
+      <div><p class="home-section-kicker">THE READING SHELF</p><h2>Books</h2><p>Books I’ve read, revisited, or found worth keeping close.</p></div>
+      <a href="{{ '/books/' | relative_url }}">All books <span>→</span></a>
+    </div>
+    <div class="home-books-grid">
+      {% assign book_counter = 0 %}
+      {% for post in books_sorted %}
+        {% if post.hidden == false %}
+          <article class="home-book-item">
+            <a class="home-book-cover" href="{{ post.url | relative_url }}">
+              {% if post.image %}<img src="{{ post.image | relative_url }}" alt="{{ post.title }}" loading="lazy">{% else %}<span>{{ post.title }}</span>{% endif %}
+            </a>
+            <div class="home-book-caption"><h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>{% if post.author_name %}<p>{{ post.author_name }}</p>{% endif %}</div>
+          </article>
+          {% assign book_counter = book_counter | plus: 1 %}
+          {% if book_counter >= 4 %}{% break %}{% endif %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
 
-  <div class="row">
+  {% assign visible_notes = site.posts | where_exp: "post", "post.hidden != true" %}
+  <section class="home-section home-notes-section">
+    <div class="home-section-heading">
+      <div><p class="home-section-kicker">THOUGHTS & EXPLANATIONS</p><h2>Notes</h2><p>Practical writing and ideas, without the course structure.</p></div>
+      <a href="{{ '/notes/' | relative_url }}">All notes <span>→</span></a>
+    </div>
+    <div class="home-notes-list">
+      {% for post in visible_notes limit:2 %}
+        <article class="home-note-item">
+          <div class="home-note-date"><strong>{{ post.date | date: "%d" }}</strong><span>{{ post.date | date: "%b %Y" }}</span></div>
+          <div class="home-note-copy">{% if post.categories.first %}<span class="note-category">{{ post.categories.first }}</span>{% endif %}<h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3><p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 145 }}</p></div>
+          <a class="home-note-arrow" href="{{ post.url | relative_url }}" aria-label="Read {{ post.title }}">↗</a>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
 
-    {% assign book_counter = 0 %}
-
-    {% for post in site.books reversed %}
-
-      {% include featuredbox_book.html %}
-
-      {% assign book_counter = book_counter | plus: 1 %}
-
-      {% if book_counter >= 4 %}
-        {% break %}
-      {% endif %}
-
-    {% endfor %}
-
-  </div>
-</section>
-
-
-<!-- Secondary Section: Notes -->
-<section class="recent-posts">
-
-  <div class="section-title">
-    <h2>
-      <span>Latest Notes</span>
-      <small>
-        <a href="/notes/">(View All Notes)</a>
-      </small>
-    </h2>
-  </div>
-
-  <div class="row listrecent">
-
-    {% for post in site.posts limit:3 %}
-      {% include postbox.html %}
-    {% endfor %}
-
-  </div>
-</section>
+  {% assign home_courses = site.courses | sort: 'title' %}
+  <section class="home-section home-courses-section">
+    <div class="home-section-heading">
+      <div><p class="home-section-kicker">LEARN BY BUILDING</p><h2>Courses</h2><p>Structured learning paths for modern software engineering.</p></div>
+      <a href="{{ '/courses/' | relative_url }}">All courses <span>→</span></a>
+    </div>
+    <div class="home-courses-grid">
+      {% for course in home_courses limit:3 %}
+        {% assign lesson_count = site.lessons | where: "course", course.course_id | size %}
+        <article class="home-course-item">
+          <a class="home-course-image" href="{{ course.url | relative_url }}">{% if course.image %}<img src="{{ course.image | relative_url }}" alt="{{ course.title }}" loading="lazy">{% else %}<span>{{ course.title }}</span>{% endif %}</a>
+          <div class="home-course-copy"><span>{{ course.level | default: 'Learning path' }} · {{ lesson_count }} lessons</span><h3><a href="{{ course.url | relative_url }}">{{ course.title }}</a></h3><p>{{ course.description | truncate: 115 }}</p><a class="home-course-link" href="{{ course.url | relative_url }}">Explore course →</a></div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+</div>

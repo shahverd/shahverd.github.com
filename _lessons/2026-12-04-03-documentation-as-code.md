@@ -7,8 +7,6 @@ lesson: 3
 permalink: /courses/ai-technical-documentation/03-documentation-as-code/
 ---
 
-# Documentation as Code
-
 ## Introduction
 
 Documentation in a wiki drifts. Nobody reviews edits, nothing links a page to the code change that made it wrong, and no test fails when an instruction stops working. Meanwhile the code goes through review, version control, and a pipeline.

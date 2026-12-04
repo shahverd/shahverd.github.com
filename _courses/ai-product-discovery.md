@@ -61,9 +61,6 @@ By the end, you will have a coherent **Product Discovery Dossier** for SignalDes
 9. Product vision, positioning, and strategic assumptions.
 10. A decision memo explaining what to do next—and what remains unknown.
 
-## Curriculum
-
-Work through the lessons in order. Each lesson adds a concrete artifact to the dossier. You can replace SignalDesk with your own idea, but keep the same evidence standards.
 
 ## Definition of done
 

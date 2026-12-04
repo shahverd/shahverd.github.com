@@ -7,8 +7,6 @@ lesson: 3
 permalink: /courses/debian-packaging/03-build-environment/
 ---
 
-# Preparing the Debian Packaging Environment
-
 Before building our first Debian package, we need a properly configured development environment.
 
 Debian packaging involves more than compiling software. We need tools to build packages, manage dependencies, generate package metadata, inspect the resulting artifacts, and check their quality.

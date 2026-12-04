@@ -7,8 +7,6 @@ lesson: 6
 permalink: /courses/ai-product-discovery/06-competitor-and-alternative-analysis/
 ---
 
-# Competitor and Alternative Analysis
-
 ## Introduction
 
 Competitor research is not a contest to collect feature screenshots. Customers compare your product with whatever they currently use—including spreadsheets, internal processes, existing platforms, consultants, and doing nothing.

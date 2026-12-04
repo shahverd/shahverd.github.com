@@ -7,8 +7,6 @@ lesson: 10
 permalink: /courses/ai-requirements-engineering/10-srs-documentation/
 ---
 
-# SRS Documentation: Structure, Writing, and Review
-
 ## Introduction
 
 The **Software Requirements Specification (SRS)** is the document, or living set of documents, that presents the agreed requirements to everyone who must build, test, approve, or rely on the system.

@@ -7,8 +7,6 @@ lesson: 9
 permalink: /courses/ai-powered-software-security/09-remediation-risk-acceptance-and-reporting/
 ---
 
-# Remediation, Risk Acceptance, and Reporting
-
 ## Introduction
 
 The team now has a threat model, a secure design, a findings register, scan results, review notes, and test results. None of it protects anyone until findings are fixed, consciously accepted, or escalated. This is where many security efforts quietly fail: the list grows, deadlines pass, and nobody can say what the real situation is.

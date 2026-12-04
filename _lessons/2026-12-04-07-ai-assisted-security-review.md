@@ -7,8 +7,6 @@ lesson: 7
 permalink: /courses/ai-powered-software-security/07-ai-assisted-security-review/
 ---
 
-# AI-Assisted Security Review
-
 ## Introduction
 
 Scanners find patterns; reviewers find intent. A missing ownership check on one endpoint, a business rule that can be bypassed by calling steps in the wrong order, or a debug route left in a release will pass most tools and be obvious to a reader who asks the right question. Code review has always been the best place to catch those problems, and it is also where AI can help most, and mislead most.

@@ -7,8 +7,6 @@ lesson: 5
 permalink: /courses/ai-powered-software-security/05-sast-and-dast/
 ---
 
-# SAST and DAST
-
 ## Introduction
 
 Reviewing every line of code by hand does not scale, and testing a running system by hand does not scale either. Automated analysis tools check the same patterns on every commit and never get tired. They also produce false alarms, miss whole categories of problems, and, if configured carelessly, produce so much noise that developers stop reading them.

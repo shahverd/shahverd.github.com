@@ -7,8 +7,6 @@ lesson: 5
 permalink: /courses/ai-devops-release-management/05-environments-configuration-and-secrets/
 ---
 
-# Environments, Configuration, and Secrets
-
 ## Introduction
 
 The pipeline builds one artifact. What makes it behave differently in staging and production is **configuration**: database addresses, feature switches, credentials, limits. Most deployment surprises come from here: a setting that differs, a secret that expired, a variable that was never set.

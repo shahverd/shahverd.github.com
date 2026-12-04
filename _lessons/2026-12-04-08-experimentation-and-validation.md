@@ -7,8 +7,6 @@ lesson: 8
 permalink: /courses/ai-product-discovery/08-experimentation-and-validation/
 ---
 
-# Experimentation and Validation
-
 ## Introduction
 
 A product team does not need to build a complete product to learn whether an assumption is risky. Interviews, workflow observation, prototypes, landing-page tests, concierge services, and technical spikes can all answer different questions.

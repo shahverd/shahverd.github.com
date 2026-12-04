@@ -7,8 +7,6 @@ lesson: 3
 permalink: /courses/ai-driven-software-operations/03-observability/
 ---
 
-# Observability
-
 ## Introduction
 
 At 14:05 a pilot customer writes: "my import has been stuck for an hour." The dashboard is green. The API's error rate is normal. Where do you look? If the answer depends on logging into servers and guessing, the system is monitored but not observable.

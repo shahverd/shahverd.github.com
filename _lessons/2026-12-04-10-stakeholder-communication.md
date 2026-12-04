@@ -7,8 +7,6 @@ lesson: 10
 permalink: /courses/ai-project-management/10-stakeholder-communication/
 ---
 
-# Stakeholder Management and Communication
-
 ## Introduction
 
 Projects rarely fail because of one technical problem alone; they fail because expectations diverge from reality and nobody noticed in time. Stakeholder management is the practice of understanding who cares about the project, what they expect, and how to keep expectations and reality aligned.

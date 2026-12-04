@@ -2,192 +2,93 @@
 layout: default
 disqus: false
 archive: false
-post_class: post-template
+post_class: book-detail-template
 ---
 
-<!-- Begin Article
-================================================== -->
-<div class="container">
-    <div class="row">
+{% assign author = site.authors[page.author] %}
+<main class="book-detail-page">
+  <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+    <a href="{{ '/books/' | relative_url }}">Books</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{ page.title }}</span>
+  </nav>
 
-        <!-- Post Share -->
-        <div class="col-md-3 pl-0">
-            
-            <div class="sticky-top sticky-top-offset">
-              <b>Author</b>: <span>{{  page.book_author }}</span>
-              <hr>
-              <b>Publisher</b>: <span>{{  page.book_publisher }}</span>
-              <hr>
-              <b>Originally published on</b>: <span>{{  page.book_date }}</span>
-              <hr>
-              <b>Number of pages</b>: <span>{{  page.book_pages }}</span>
-              <hr>
-              {% include share.html %}
-            </div>
-            
+  <header class="book-detail-hero">
+    <div class="book-detail-cover-wrap">
+      <div class="book-detail-cover">
+        {% if page.image %}
+          {% if page.image contains '://' %}
+            <img src="{{ page.image }}" alt="Cover of {{ page.title }}" onerror="this.style.display='none'">
+          {% else %}
+            <img src="{{ page.image | relative_url }}" alt="Cover of {{ page.title }}" onerror="this.style.display='none'">
+          {% endif %}
+        {% endif %}
+        <div class="book-cover-fallback" aria-hidden="true">
+          <span class="book-cover-kicker">A BOOK TO EXPLORE</span>
+          <strong>{{ page.title }}</strong>
+          {% if page.book_author %}<span>{{ page.book_author }}</span>{% endif %}
         </div>
-
-        <!-- Post -->
-        {% assign author = site.authors[page.author] %}
-
-        <div class="col-md-9 flex-first flex-md-unordered">
-            <div class="mainheading">
-
-                <!-- Author Box -->
-                {% if page.author %}
-                <div class="row post-top-meta">
-                    <div class="col-xs-12 col-md-3 col-lg-2 text-center text-md-left mb-4 mb-md-0">
-                        {% if author.avatar %}
-                        <img class="author-thumb" src="{{site.baseurl}}/{{ author.avatar }}" alt="{{ author.display_name }}">
-                        {% else %}
-                        <img class="author-thumb" src="https://www.gravatar.com/avatar/{{ author.gravatar }}?s=250&d=mm&r=x" alt="{{ author.display_name }}">
-                        {% endif %}
-                    </div>
-                    <div class="col-xs-12 col-md-9 col-lg-10 text-center text-md-left">
-                        <a target="_blank" class="link-dark" href="{{ author.web }}">{{ author.display_name }}</a><a target="_blank" href="{{ author.twitter }}" class="btn follow">Follow</a>
-                        <span class="author-description">{{ author.description }}</span>
-                    </div>
-                </div>
-                {% endif %}
-
-                <!-- Post Title -->
-                <h1 class="posttitle">{{ page.title }}</h1>
-
-            </div>
-
-            <!-- Adsense if enabled from _config.yml (change your pub id and slot) -->
-            {% if site.adsense == "enabled" %}
-                {% include adsense-under-header.html %}
-            {% endif %}
-            <!-- End Adsense -->
-
-            <!-- Post Featured Image -->
-            {% if page.image %}
-
-            {% if site.lazyimages == "enabled" %}
-            <img class="featured-image img-fluid lazyimg" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAACCAQAAAA3fa6RAAAADklEQVR42mNkAANGCAUAACMAA2w/AMgAAAAASUVORK5CYII=" data-src="{% if page.image contains "://" %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" alt="{{ page.title }}">
-            {% else %}
-            <img class="featured-image img-fluid" src="{% if page.image contains "://" %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" alt="{{ page.title }}">
-            {% endif %}
-
-            {% endif %}
-            <!-- End Featured Image -->
-
-            <!-- Post Content -->
-            <div class="article-post">
-                <!-- Toc if any -->
-                {% if page.toc %}
-                    {% if page.beforetoc %}
-                        <p><em>{{page.beforetoc}}</em></p>
-                    {% endif %}
-                    <div class="toc mt-4 mb-4 lead">
-                        <h3 class="font-weight-bold">Summary</h3>
-                        {% include toc.html html=content %}
-                    </div>
-                {% endif %}
-                <!-- End Toc -->
-                {{content}}
-            </div>
-
-            <!-- Rating -->
-            {% if page.rating %}
-            <div class="rating mb-4 d-flex align-items-center">
-                <strong class="mr-1">Rating:</strong> {% include star_rating.html %}
-            </div>
-            {% endif %}
-
-            <!-- Post Date -->
-            <p>
-            <small>
-                <span class="post-date"><time class="post-date" datetime="{{ page.date | date:"%Y-%m-%d" }}">{{ page.date | date_to_string }}</time></span>           
-                {% if page.last_modified_at %}
-                (Updated: <time datetime="{{ page.last_modified_at | date_to_xmlschema }}" itemprop="dateModified">{{ page.last_modified_at | date: "%b %-d, %Y" }}</time>)
-                {% endif %}
-                </small>
-            </p>
-
-            <!-- Post Categories -->
-            <div class="after-post-cats">
-                <ul class="tags mb-4">
-                    {% assign sortedCategories = page.categories | sort %}
-                    {% for category in sortedCategories %}
-                    <li>
-                        <a class="smoothscroll" href="{{site.baseurl}}/categories#{{ category | replace: " ","-" }}">{{ category }}</a>
-                    </li>
-                    {% endfor %}
-                </ul>
-            </div>
-            <!-- End Categories -->
-
-            <!-- Post Tags -->
-            <div class="after-post-tags">
-                <ul class="tags">
-                    {% assign sortedTags = page.tags | sort %}
-                    {% for tag in sortedTags %}
-                    <li>
-                        <a class="smoothscroll" href="{{site.baseurl}}/tags#{{ tag | replace: " ","-" }}">#{{ tag }}</a>
-                    </li>
-                    {% endfor %}
-                </ul>
-            </div>
-            <!-- End Tags -->
-
-            <!-- Prev/Next -->
-            <div class="row PageNavigation d-flex justify-content-between font-weight-bold">
-            {% if page.previous.url %}
-            <a class="prev d-block col-md-6" href="{{page.previous.url}}"> &laquo; {{page.previous.title}}</a>
-            {% endif %}
-            {% if page.next.url %}
-            <a class="next d-block col-md-6 text-lg-right" href="{{page.next.url}}">{{page.next.title}} &raquo; </a>
-            {% endif %}
-            <div class="clearfix"></div>
-            </div>
-            <!-- End Categories -->
-
-        </div>
-        <!-- End Post -->
-
+      </div>
+      <span class="book-cover-caption">BOOK NOTES &amp; READING GUIDE</span>
     </div>
-</div>
-<!-- End Article
-================================================== -->
 
-<!-- Begin Comments
-================================================== -->
-{% if page.comments != false %}
-    <div class="container">
-        <div id="comments" class="row justify-content-center mb-5">
-            <div class="col-md-8">
-                {% include disqus.html %}
-            </div>
-        </div>
+    <div class="book-detail-intro">
+      <p class="book-detail-eyebrow">FROM THE READING SHELF</p>
+      <h1>{{ page.title }}</h1>
+      {% if page.book_author %}<p class="book-detail-author">by <strong>{{ page.book_author }}</strong></p>{% endif %}
+      {% if page.description %}<p class="book-detail-description">{{ page.description }}</p>{% endif %}
+
+      <div class="book-detail-facts" aria-label="Book details">
+        {% if page.book_date %}<div class="book-fact"><span>FIRST PUBLISHED</span><strong>{{ page.book_date }}</strong></div>{% endif %}
+        {% if page.book_publisher %}<div class="book-fact"><span>PUBLISHER</span><strong>{{ page.book_publisher }}</strong></div>{% endif %}
+        {% if page.book_pages %}<div class="book-fact"><span>LENGTH</span><strong>{{ page.book_pages }}{% unless page.book_pages contains 'Varies' %} pages{% endunless %}</strong></div>{% endif %}
+      </div>
+
+      {% if page.rating %}
+        <div class="book-detail-rating"><span>MY RATING</span>{% include star_rating.html %}</div>
+      {% endif %}
+      <a class="book-back-link" href="{{ '/books/' | relative_url }}">← Back to the library</a>
     </div>
-{% endif %}
-<!--End Comments
-================================================== -->
+  </header>
 
-<!-- Review with LD-JSON, adapt it for your needs if you like, but make sure you test the generated HTML source code first: 
-https://search.google.com/structured-data/testing-tool/u/0/
-================================================== -->
-{% if page.rating %}
-<script type="application/ld+json">
-{
-  "@context": "http://schema.org/",
-  "@type": "Review",
-  "itemReviewed": {
-    "@type": "Thing",
-    "name": "{{ page.title }}"
-  },
-  "author": {
-    "@type": "Person",
-    "name": "{{ author.display_name }}"
-  },
-  "datePublished": "{{ page.date | date:"%Y-%m-%d" }}",
-  "reviewRating": {
-    "@type": "Rating",
-    "ratingValue": "{{ page.rating }}",
-    "bestRating": "5"
-  }
-}
-</script>
-{% endif %}
+  <div class="book-detail-body">
+    <article class="book-reading-content">
+      <div class="book-reading-heading">
+        <p class="book-detail-eyebrow">READING NOTES</p>
+        <h2>About this book</h2>
+      </div>
+      <div class="book-article-content">
+        {{ content }}
+      </div>
+
+      {% if page.categories.size > 0 or page.tags.size > 0 %}
+        <footer class="book-taxonomy">
+          {% if page.categories.size > 0 %}
+            <div><span>FILED UNDER</span>{% for category in page.categories %}<a href="{{ '/categories' | relative_url }}#{{ category | slugify }}">{{ category }}</a>{% endfor %}</div>
+          {% endif %}
+          {% if page.tags.size > 0 %}
+            <div><span>TOPICS</span>{% for tag in page.tags %}<a href="{{ '/tags' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a>{% endfor %}</div>
+          {% endif %}
+        </footer>
+      {% endif %}
+    </article>
+
+    <aside class="book-detail-sidebar">
+      <div class="book-sidebar-card">
+        <p class="book-detail-eyebrow">A NOTE FROM THE READER</p>
+        {% if author.gravatar %}
+          <img class="book-reader-avatar" src="https://www.gravatar.com/avatar/{{ author.gravatar }}?s=120&d=mm&r=x" alt="{{ author.display_name }}">
+        {% endif %}
+        <h3>{{ author.display_name | default: 'The reader' }}</h3>
+        <p>{{ author.description | default: 'Reading, collecting ideas, and making notes along the way.' }}</p>
+        {% if author.web %}<a href="{{ author.web }}" target="_blank" rel="noopener">About the reader ↗</a>{% endif %}
+      </div>
+      <div class="book-sidebar-card book-library-card">
+        <span class="book-library-mark">B</span>
+        <h3>More books, more ideas.</h3>
+        <p>Explore the rest of the reading shelf.</p>
+        <a href="{{ '/books/' | relative_url }}">Browse all books <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+</main>

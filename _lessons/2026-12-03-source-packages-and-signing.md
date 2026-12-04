@@ -7,8 +7,6 @@ lesson: 16
 permalink: /courses/debian-packaging/16-source-packages-and-signing/
 ---
 
-# Source Packages and Signing
-
 A Debian binary package is what users install. A Debian source package contains the source and packaging metadata needed to build those binaries.
 
 When distributing packages, maintainers often need both source and binary artifacts, together with cryptographic signatures that allow recipients to verify their origin and integrity.

@@ -7,8 +7,6 @@ lesson: 2
 permalink: /courses/ai-software-development/02-prompting-for-software-development/
 ---
 
-# Prompting for Software Development
-
 ## Introduction
 
 "Add CSV import" is a task. It is not a specification. An assistant given that sentence will make dozens of silent decisions: file size limits, encoding, what counts as invalid, how errors are reported, which libraries to use. Some will be wrong for your system, and you will discover them one at a time.

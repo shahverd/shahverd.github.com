@@ -7,8 +7,6 @@ lesson: 1
 permalink: /courses/ai-powered-software-security/01-security-fundamentals-and-risk/
 ---
 
-# Security Fundamentals and Risk
-
 ## Introduction
 
 The Production Deployment Pipeline is complete and the release candidate is ready for a pilot. Then a pilot customer's IT manager sends a short questionnaire: How do you separate our data from other customers? Who at your company can read it? What happens if one of your servers is compromised? Do you scan for vulnerabilities? Most teams discover they cannot answer these questions with evidence.

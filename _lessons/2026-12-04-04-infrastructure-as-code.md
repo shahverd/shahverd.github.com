@@ -7,8 +7,6 @@ lesson: 4
 permalink: /courses/ai-devops-release-management/04-infrastructure-as-code/
 ---
 
-# Infrastructure as Code
-
 ## Introduction
 
 Someone creates a database through a cloud console, tweaks a firewall rule "just for now," and resizes a server during an incident. Months later nobody knows what exists, why, or how to recreate it. The staging environment differs from production in twenty undocumented ways.
