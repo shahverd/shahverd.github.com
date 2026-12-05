@@ -2,61 +2,64 @@
 layout: resume
 title: Resume
 permalink: /resume/
-description: Professional experience, software engineering skills, selected projects, and education of Mostafa Shahverdy.
+description: Résumé of Mostafa Shahverdy, Senior Software Engineer with 15+ years of experience in backend development and application security.
 comments: false
 resume:
   name_first: MOSTAFA
   name_last: SHAHVERDY
-  role: Senior Software Engineer
-  focus: Backend Engineering · Software Architecture · Cloud Infrastructure · Application Security
-  phone: '+98 (918) 750-5369'
-  phone_url: 'tel:+989187505369'
+  role: Senior Software Engineer, Application Security
+  focus: Backend Engineering · Application Security · Automation · Cloud Infrastructure
+  # Phone is intentionally not shown on the public page (spam/scraping). Uncomment to show it again.
+  # phone: '+98 (918) 750-5369'
+  # phone_url: 'tel:+989187505369'
   email: shahverdy.m@gmail.com
   github: https://github.com/shahverd
   linkedin: https://www.linkedin.com/in/shahverd
+  # Optional: put a real PDF in the repo (e.g. /assets/files/mostafa-shahverdy-cv.pdf) and uncomment.
+  # When set, the page links to it instead of opening the print dialog.
+  # pdf: /assets/files/mostafa-shahverdy-cv.pdf
   experience:
     - company: Bank Saderat Iran
-      subtitle: Software Engineering, Application Security & Banking Operations · Hamedan, Iran
+      subtitle: Senior Software Engineer, Application Security · Hamedan, Iran
       date: 2014 – Present
       bullets:
-        - Assess the security of web applications, APIs, and internal services; identify vulnerabilities and review source code and software architecture.
-        - Develop automated tools for application scanning, security assessment, and recurring technical workflows.
-        - Work with development teams to communicate findings, support remediation, and coordinate application security activities.
-        - Independently designed and built banking automation tools, including a loan disbursement workflow and a debt-recovery tool for checking debtor and guarantor account balances.
-        - Developed a fraud-detection solution and a range of smaller utilities to improve operational processes.
-        - Owned the full delivery cycle of these tools, from understanding operational requirements and selecting an approach to implementation, testing, deployment, and support. Tools were used by employees in multiple branches.
-        - Applied security-conscious dependency management and favored minimal, maintainable implementations in environments with strict software approval requirements.
+        - Assess the security of web applications, APIs, and internal services through vulnerability analysis and source-code and architecture review; report findings and support development teams through remediation.
+        - Developed an in-house tool for automated application scanning and security assessment, complemented by manual testing with Burp Suite, curl, and other tools.
+        # TODO: add numbers where you can, e.g. number of branches/users, time saved per loan or recovery check, fraud cases flagged, applications assessed, vulnerabilities found.
+        - Independently designed and built internal banking automation used by employees across multiple branches, including a Python-based loan disbursement workflow and debt-recovery tool (which checks debtor and guarantor account balances), a fraud-detection solution, and a range of smaller utilities.
+        - Designed and built a large Go application for bulk calculation of custom interest on high-balance provincial accounts, handling many customer-specific interest contract types that the core banking system does not compute.
+        - Owned the full delivery cycle of these tools, from operational requirements and approach selection to implementation, testing, deployment, and support.
+        - Applied security-conscious dependency management and favored minimal, maintainable implementations in an environment with strict software approval requirements.
     - company: M-TND
-      subtitle: Remote Software Engineer · Belfast, United Kingdom
+      # TODO: confirm the engagement type (contract / part-time). It overlaps with the bank role, so it should say so.
+      subtitle: Remote Software Engineer (Part-time, alongside Bank Saderat role) · Belfast, United Kingdom
       date: 2016 – 2018 | 2020 – 2022
       bullets:
-        - Was the primary engineer responsible for the development of *EyeSignUp CRM*, a commercial customer relationship management product built with PHP, MySQL, AngularJS, and the LAMP stack.
-        - Worked with stakeholders to clarify requirements, shape the implementation, and deliver product functionality.
-        - Owned ongoing maintenance, CI/CD, deployment, and technical delivery; coordinated the work of a junior frontend developer.
+        - Primary engineer on *EyeSignUp CRM*, a commercial customer relationship management product built with PHP, MySQL, AngularJS, and the LAMP stack.
+        - Worked with stakeholders to clarify requirements and deliver product functionality.
+        - Owned maintenance, CI/CD, and deployment; coordinated the work of a junior frontend developer.
     - company: Freelance Software Developer
       subtitle: Web Development & WordPress Solutions
       date: 2012 – 2014
       bullets:
-        - Delivered websites for clients and developed custom WordPress plugins to address specific business and functional requirements.
-        - Managed projects independently, from gathering requirements and implementation through delivery and follow-up changes.
+        - Delivered client websites and custom WordPress plugins, managing each project independently from requirements through delivery and follow-up changes.
     - company: Bu-Ali Sina University
       subtitle: Programmer · Hamedan, Iran
       date: 2009 – 2012
       bullets:
-        - Developed a PHP application for exploring a Persian ICT lexical database containing more than 30,000 terms and semantic relationships as part of the collaborative *ICTWordnet* academic project.
-        - Contributed to the development of the lexical database and collaborated with faculty members and student contributors.
-        - Implemented and experimentally validated an algorithm for error control in video streaming, based on the research paper *Error Control for Video Streaming with Small Data Units* by Jari Korhonen and Pascal Frossard.
-        - Served as a teaching assistant for Computer Networks and Internet Engineering.
+        - Built a PHP application for exploring a Persian ICT lexical database of 30,000+ terms and semantic relationships for the collaborative *ICTWordnet* academic project, and contributed to the database itself.
+        - Implemented and experimentally validated an error-control algorithm for video streaming, based on *Error Control for Video Streaming with Small Data Units* (Korhonen and Frossard).
+        - Teaching assistant for Computer Networks and Internet Engineering.
     - company: Telecommunication Company of Hamedan
       subtitle: Programmer · Hamedan, Iran
       date: 2008 – 2009
       bullets:
         - Developed a PHP application to manage BTS maintenance activities and coordinate technician visits to network sites.
   skills:
-    - name: Programming Languages
-      value: Python, JavaScript, Go
+    - name: Languages
+      value: Python, JavaScript, Go, SQL
     - name: Backend & Web
-      value: Backend development, REST API design, web applications, WordPress
+      value: Backend development, REST API design, web applications
     - name: Architecture & Engineering
       value: Modular and layered architecture, SOLID principles, design patterns, code review
     - name: Cloud & Infrastructure
@@ -64,17 +67,24 @@ resume:
     - name: Databases & Delivery
       value: PostgreSQL, MySQL, Git, CI/CD, deployment automation
     - name: Quality & Security
-      value: Unit and integration testing, automated testing, application security assessment, API security, vulnerability analysis
+      value: Application security assessment, API security, vulnerability analysis, source-code review, Burp Suite, curl, custom security tooling, unit and integration testing
     - name: AI-Assisted Development
-      value: Effective use of AI coding assistants for software design, implementation, review, and development workflows
+      value: AI coding assistants for design, implementation, and code review
   projects:
+    # TODO: add install counts or users to descriptions if they are decent.
     - name: Typist
-      description: A Chrome extension that helps users practice Persian touch typing.
+      url: https://chromewebstore.google.com/detail/typist-%D8%AA%D8%A7%DB%8C%D9%BE%D8%B3%D8%AA/lkdccdhdmdolnlhdebnmjfeieamofadf
+      description: Chrome extension for practicing Persian touch typing.
+      stack: JavaScript
     - name: Shamsi Calendar Add-on
-      description: A Google Workspace Calendar add-on providing Persian calendar functionality.
+      url: https://shamsical.ir/website/
+      description: Google Workspace Calendar add-on providing Persian (Shamsi) calendar functionality.
     - name: Js-Injector
-      description: A Chrome extension for injecting custom JavaScript into websites.
+      url: https://github.com/shahverd/js-injector
+      description: Chrome extension for injecting custom JavaScript into websites.
+      stack: JavaScript
   education:
+    # TODO: optionally add a thesis: "thesis: <title>" under the M.Sc. entry.
     - institution: Payame Noor University
       degree: M.Sc. in Computer Engineering · 2018
       field: Software Engineering
@@ -82,19 +92,14 @@ resume:
       degree: B.Sc. in Computer Engineering · 2010
       field: Software Engineering
   awards:
+    # TODO: add the year to "Employee of the Year".
     - Employee of the Year — Bank Saderat Iran, Hamedan Province.
-    - Hamedan ACM Programming Contest — 1st place, 2007.
-    - Hamedan ACM Programming Contest — 2nd place, 2006.
+    - Hamedan ACM Programming Contest — 1st place (2007), 2nd place (2006).
   certificate:
     name: Building Modern Applications on AWS
     url: https://courses.edx.org/certificates/f087d1b81808471caa0bd79d09458e49
   languages:
     - Persian — Native
     - English — Professional Working Proficiency
-  profiles:
-    - name: LinkedIn
-      url: https://www.linkedin.com/in/shahverd
-    - name: GitHub
-      url: https://github.com/shahverd
 ---
-Senior Software Engineer with experience spanning backend development, software architecture, application security, and cloud infrastructure. Experienced in independently taking software initiatives from problem analysis and requirements through design, implementation, testing, deployment, and operational support. Background includes building internal banking automation tools, developing and maintaining a commercial CRM product, reviewing application and API security, and creating open-source software. Comfortable working across Python, JavaScript and Go, with a pragmatic approach to architecture, automation, security-conscious dependency management, and AI-assisted software development.
+Senior Software Engineer with 15+ years of experience in backend development and application security. At Bank Saderat Iran, independently designed, built, and operated internal automation tools used across multiple branches, alongside security reviews of web applications and APIs. Previously the primary engineer on a commercial CRM product and author of open-source browser extensions. Experienced in taking projects from requirements through deployment and support, favoring minimal, maintainable code and careful dependency management, including in strictly controlled environments, and making productive use of AI coding assistants.
