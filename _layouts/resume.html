@@ -1,6 +1,78 @@
 ---
 layout: default
 ---
+{% assign r = page.resume %}
 <main class="resume-page">
-  {{ content }}
+  <header class="resume-header">
+    <div class="resume-header-copy">
+      <p class="resume-eyebrow">CV/Resumé</p>
+      <h1>{{ r.name_first }} <span>{{ r.name_last }}</span></h1>
+      <p class="resume-role">{{ r.role }}</p>
+      <p class="resume-role-focus">{{ r.focus }}</p>
+      <div class="resume-contact" aria-label="Contact information">
+        <a href="{{ r.phone_url }}">{{ r.phone }}</a>
+        <a href="mailto:{{ r.email }}">{{ r.email }}</a>
+        <a href="{{ r.github }}" target="_blank" rel="noopener noreferrer">github.com/shahverd</a>
+        <a href="{{ r.linkedin }}" target="_blank" rel="noopener noreferrer">linkedin.com/in/shahverd</a>
+      </div>
+    </div>
+    <div class="resume-actions" aria-label="Resume actions">
+      <button class="resume-print-button" type="button" onclick="window.print()"><span aria-hidden="true">↓</span> Download PDF</button>
+      <p>Opens the print dialog. Select “Save as PDF”.</p>
+    </div>
+  </header>
+
+  <section class="resume-summary" aria-labelledby="resume-summary-title">
+    <p class="resume-section-kicker">PROFILE</p>
+    <h2 id="resume-summary-title" class="sr-only">Professional Summary</h2>
+    {{ content }}
+  </section>
+
+  <div class="resume-body-grid">
+    <div class="resume-main-column">
+      <section class="resume-section" aria-labelledby="resume-experience-title">
+        <div class="resume-section-heading"><p class="resume-section-kicker">CAREER HISTORY</p><h2 id="resume-experience-title">Professional Experience</h2></div>
+        {% for job in r.experience %}
+        <article class="resume-entry">
+          <div class="resume-entry-heading"><div><h3>{{ job.company }}</h3><p class="resume-entry-subtitle">{{ job.subtitle }}</p></div><span class="resume-date">{% assign dates = job.date | split: " | " %}{% for date in dates %}{% unless forloop.first %}<br>{% endunless %}{{ date }}{% endfor %}</span></div>
+          <ul>{% for bullet in job.bullets %}<li>{{ bullet | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul>
+        </article>
+        {% endfor %}
+      </section>
+
+      <section class="resume-section" aria-labelledby="resume-skills-title">
+        <div class="resume-section-heading"><p class="resume-section-kicker">TECHNICAL TOOLKIT</p><h2 id="resume-skills-title">Technical Skills</h2></div>
+        <div class="resume-skill-groups">{% for skill in r.skills %}<div class="resume-skill-group"><h3>{{ skill.name }}</h3><p>{{ skill.value }}</p></div>{% endfor %}</div>
+      </section>
+
+      <section class="resume-section" aria-labelledby="resume-open-source-title">
+        <div class="resume-section-heading"><p class="resume-section-kicker">SELECTED PROJECTS</p><h2 id="resume-open-source-title">Open Source Development</h2></div>
+        <div class="resume-project-list">{% for project in r.projects %}<article class="resume-project"><h3>{{ project.name }}</h3><p>{{ project.description }}</p></article>{% endfor %}</div>
+      </section>
+    </div>
+
+    <aside class="resume-sidebar">
+      <section class="resume-section" aria-labelledby="resume-education-title">
+        <div class="resume-section-heading"><p class="resume-section-kicker">ACADEMIC BACKGROUND</p><h2 id="resume-education-title">Education</h2></div>
+        {% for item in r.education %}<article class="resume-compact-entry"><h3>{{ item.institution }}</h3><p>{{ item.degree }}</p><span>{{ item.field }}</span></article>{% endfor %}
+      </section>
+      <section class="resume-section" aria-labelledby="resume-awards-title">
+        <div class="resume-section-heading"><p class="resume-section-kicker">RECOGNITION</p><h2 id="resume-awards-title">Awards</h2></div>
+        <ul class="resume-simple-list">{% for award in r.awards %}<li>{{ award }}</li>{% endfor %}</ul>
+      </section>
+      <section class="resume-section" aria-labelledby="resume-certificates-title">
+        <div class="resume-section-heading"><p class="resume-section-kicker">CONTINUOUS LEARNING</p><h2 id="resume-certificates-title">Certification</h2></div>
+        <p class="resume-certificate"><a href="{{ r.certificate.url }}" target="_blank" rel="noopener noreferrer">{{ r.certificate.name }} <span aria-hidden="true">↗</span></a></p>
+      </section>
+      <section class="resume-section" aria-labelledby="resume-community-title">
+        <div class="resume-section-heading"><p class="resume-section-kicker">LANGUAGES</p><h2 id="resume-community-title">Languages</h2></div>
+        <ul class="resume-simple-list">{% for language in r.languages %}<li>{{ language }}</li>{% endfor %}</ul>
+      </section>
+      <section class="resume-section" aria-labelledby="resume-profiles-title">
+        <div class="resume-section-heading"><p class="resume-section-kicker">ONLINE</p><h2 id="resume-profiles-title">Profiles</h2></div>
+        <ul class="resume-simple-list resume-social-list">{% for profile in r.profiles %}<li><a href="{{ profile.url }}" target="_blank" rel="noopener noreferrer">{{ profile.name }}</a></li>{% endfor %}</ul>
+      </section>
+    </aside>
+  </div>
+  <footer class="resume-bottom-note"><span>Mostafa Shahverdy</span><span>CV/Resumé</span></footer>
 </main>
